@@ -31,14 +31,11 @@ const PATH = "/dashboard/profesor/preparar";
 const EVALUACION = ["", "1.ª evaluación", "2.ª evaluación", "3.ª evaluación"];
 
 /**
- * Qué unidades dibujan ya con los bloques reales de LEGO.
- *
- * De momento solo 1.º ESO unidad 1, que es lo acordado para esta etapa. El
- * resto sigue con el dibujo de siempre hasta que se revise unidad por unidad.
+ * Si los bloques de ejemplo de esta página se dibujan con los bloques reales
+ * de LEGO. Ponlo a false y vuelve el dibujo de siempre en toda la página, sin
+ * tocar nada más: es el único interruptor.
  */
-function usaBloquesLego(curso: Course, unidad: number): boolean {
-  return curso === "1ESO" && unidad === 1;
-}
+const BLOQUES_LEGO = true;
 
 /**
  * Un programa en su hueco: con los bloques reales donde toca, y con el dibujo
@@ -127,7 +124,7 @@ export default async function PrepararClasesPage({
   const contenido = getContenido(curso, numero);
   const intermedias = getPracticasIntermediasDeUnidad(curso, numero);
   const setup = unidad ? getHubSetup(unidad) : null;
-  const lego = usaBloquesLego(curso, numero);
+  const lego = BLOQUES_LEGO;
 
   const explicacionDe = (texto: string) =>
     contenido?.bloques.find((item) => item.texto === texto)?.explicacion;

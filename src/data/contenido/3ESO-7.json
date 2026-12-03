@@ -83,7 +83,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "midiendo · 1"
+        "valor": "midiendo = 1"
       },
       {
         "texto": "mover ↑ durante 10 rotaciones",
@@ -97,7 +97,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "midiendo · 0"
+        "valor": "midiendo = 0"
       },
       {
         "texto": "Enviar mensaje",
@@ -136,12 +136,12 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "mayor · Elemento 1 de huecos"
+        "valor": "mayor = Elemento 1 de huecos"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "paso · 1"
+        "valor": "paso = 1"
       },
       {
         "texto": "Repetir bucle hasta",
@@ -156,12 +156,12 @@
       {
         "texto": "Fijar variable a",
         "nivel": 2,
-        "valor": "mayor · Elemento paso de huecos"
+        "valor": "mayor = Elemento paso de huecos"
       },
       {
         "texto": "Cambiar variable por",
         "nivel": 1,
-        "valor": "paso · 1"
+        "valor": "paso por 1"
       },
       {
         "texto": "escribir Hello",
@@ -278,7 +278,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "midiendo · 1"
+          "valor": "midiendo = 1"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -292,7 +292,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "midiendo · 0"
+          "valor": "midiendo = 0"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -337,7 +337,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "paso · 1"
+          "valor": "paso = 1"
         },
         {
           "texto": "Repetir bucle hasta",
@@ -359,7 +359,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "paso · 1"
+          "valor": "paso por 1"
         }
       ],
       "notas": "Recorrer con índice es la herramienta de la unidad. Si se pasan de la longitud, el elemento sale vacío.",
@@ -602,7 +602,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "midiendo · 1"
+          "valor": "midiendo = 1"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -616,7 +616,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "midiendo · 0"
+          "valor": "midiendo = 0"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -694,7 +694,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "midiendo · 1"
+          "valor": "midiendo = 1"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -708,7 +708,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "midiendo · 0"
+          "valor": "midiendo = 0"
         },
         {
           "texto": "Enviar mensaje",
@@ -747,12 +747,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "mayor · Elemento 1 de huecos"
+          "valor": "mayor = Elemento 1 de huecos"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "paso · 1"
+          "valor": "paso = 1"
         },
         {
           "texto": "Repetir bucle hasta",
@@ -767,12 +767,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "mayor · Elemento paso de huecos"
+          "valor": "mayor = Elemento paso de huecos"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "paso · 1"
+          "valor": "paso por 1"
         },
         {
           "texto": "escribir Hello",

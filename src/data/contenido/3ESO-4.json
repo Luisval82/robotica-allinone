@@ -79,7 +79,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "avisos · 0"
+        "valor": "avisos = 0"
       },
       {
         "texto": "empezar a mover a ↑",
@@ -100,7 +100,7 @@
       {
         "texto": "Cambiar variable por",
         "nivel": 0,
-        "valor": "avisos · 1"
+        "valor": "avisos por 1"
       },
       {
         "texto": "Tocar nota X segundos",
@@ -239,7 +239,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "marcas · 0"
+          "valor": "marcas = 0"
         },
         {
           "texto": "fijar A+B como motores en movimiento",
@@ -270,7 +270,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 0,
-          "valor": "marcas · 1"
+          "valor": "marcas por 1"
         }
       ],
       "notas": "El sombrero del color salta cada vez que entra en el rojo, no mientras está encima. Verlo con una tira ancha lo deja claro.",
@@ -347,7 +347,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "marcas · 0"
+          "valor": "marcas = 0"
         },
         {
           "texto": "empezar a mover a ↑",
@@ -378,7 +378,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 0,
-          "valor": "marcas · 1"
+          "valor": "marcas por 1"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -571,7 +571,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "avisos · 0"
+          "valor": "avisos = 0"
         },
         {
           "texto": "empezar a mover a ↑",
@@ -592,7 +592,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 0,
-          "valor": "avisos · 1"
+          "valor": "avisos por 1"
         },
         {
           "texto": "Tocar nota X segundos",
@@ -709,7 +709,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "avisos · 0"
+          "valor": "avisos = 0"
         },
         {
           "texto": "empezar a mover a ↑",
@@ -730,7 +730,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 0,
-          "valor": "avisos · 1"
+          "valor": "avisos por 1"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",

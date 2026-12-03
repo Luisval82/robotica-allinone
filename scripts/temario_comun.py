@@ -17,6 +17,19 @@ UNIDADES_JSON = RAIZ / "src/data/unidades.json"
 BLOQUES_JSON = RAIZ / "src/data/bloques.json"
 
 
+# Cómo se separan los dos valores de un bloque sin partes.
+#
+# En el temario se escribe siempre con « · », que es cómodo de leer. Pero dos
+# bloques tienen una sintaxis propia que esperan tanto el visor de LEGO como
+# el FORMATO-FILAS del paquete, y escrita de otra forma no la reconocen: la
+# dibujan como un bloque genérico en vez de como el bloque real. La
+# traducción se hace aquí, una vez, y no a mano en 159 sitios del temario.
+SEPARADOR = {
+    "Fijar variable a": " = ",        # «cuenta = 0»
+    "Cambiar variable por": " por ",  # «cuenta por 1»
+}
+
+
 def b(texto, nivel=0, *valores):
     """Una fila de programa: el bloque, su sangría y lo que va en sus huecos.
 
@@ -39,7 +52,7 @@ def b(texto, nivel=0, *valores):
         if CATALOGO.get(texto, {}).get("partes"):
             fila["valores"] = texto_valores
         else:
-            fila["valor"] = " · ".join(texto_valores)
+            fila["valor"] = " · ".join(texto_valores).replace(" · ", SEPARADOR.get(texto, " · "))
     return fila
 
 

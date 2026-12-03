@@ -95,7 +95,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "angulo · A posición"
+        "valor": "angulo = A posición"
       },
       {
         "texto": "escribir Hello",
@@ -290,7 +290,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "angulo · A posición"
+          "valor": "angulo = A posición"
         },
         {
           "texto": "escribir Hello",
@@ -511,7 +511,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "angulo · A posición"
+          "valor": "angulo = A posición"
         },
         {
           "texto": "escribir Hello",

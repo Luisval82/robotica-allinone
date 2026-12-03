@@ -97,7 +97,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "tiempo · Cronómetro"
+        "valor": "tiempo = Cronómetro"
       },
       {
         "texto": "escribir Hello",
@@ -213,7 +213,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "tiempo · Cronómetro"
+          "valor": "tiempo = Cronómetro"
         },
         {
           "texto": "escribir Hello",
@@ -348,7 +348,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "tiempo · Cronómetro"
+          "valor": "tiempo = Cronómetro"
         },
         {
           "texto": "escribir Hello",
@@ -581,7 +581,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "tiempo · Cronómetro"
+          "valor": "tiempo = Cronómetro"
         },
         {
           "texto": "escribir Hello",
@@ -680,7 +680,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "tiempo · Cronómetro"
+          "valor": "tiempo = Cronómetro"
         },
         {
           "texto": "escribir Hello",

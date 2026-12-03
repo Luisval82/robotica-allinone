@@ -488,7 +488,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "avisos · 0"
+          "valor": "avisos = 0"
         },
         {
           "texto": "Bucle infinito",
@@ -502,7 +502,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 2,
-          "valor": "avisos · 1"
+          "valor": "avisos por 1"
         },
         {
           "texto": "escribir Hello",

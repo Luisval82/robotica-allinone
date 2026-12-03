@@ -77,7 +77,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "destino · Elegir un número aleatorio 1 a 3"
+        "valor": "destino = Elegir un número aleatorio 1 a 3"
       },
       {
         "texto": "escribir Hello",
@@ -89,7 +89,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "camino · destino × 20"
+        "valor": "camino = destino × 20"
       },
       {
         "texto": "mover ↑ durante 10 rotaciones",
@@ -314,7 +314,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 1,
-          "valor": "dado · Elegir un número aleatorio 1 a 6"
+          "valor": "dado = Elegir un número aleatorio 1 a 6"
         },
         {
           "texto": "escribir Hello",
@@ -513,7 +513,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "destino · Elegir un número aleatorio 1 a 3"
+          "valor": "destino = Elegir un número aleatorio 1 a 3"
         },
         {
           "texto": "escribir Hello",
@@ -525,7 +525,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "camino · destino × 20"
+          "valor": "camino = destino × 20"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -605,7 +605,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "paradas · 0"
+          "valor": "paradas = 0"
         },
         {
           "texto": "Repetir bucle",
@@ -634,7 +634,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "paradas · 1"
+          "valor": "paradas por 1"
         },
         {
           "texto": "escribir Hello",

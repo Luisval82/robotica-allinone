@@ -94,7 +94,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "paso · 1"
+        "valor": "paso = 1"
       },
       {
         "texto": "Repetir bucle hasta",
@@ -111,7 +111,7 @@
       {
         "texto": "Cambiar variable por",
         "nivel": 1,
-        "valor": "paso · 1"
+        "valor": "paso por 1"
       }
     ]
   },
@@ -237,7 +237,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "paso · 1"
+          "valor": "paso = 1"
         },
         {
           "texto": "Repetir bucle hasta",
@@ -254,7 +254,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "paso · 1"
+          "valor": "paso por 1"
         },
         {
           "texto": "Esperar X segundos",
@@ -510,7 +510,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "paso · 1"
+          "valor": "paso = 1"
         },
         {
           "texto": "Repetir bucle hasta",
@@ -527,7 +527,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "paso · 1"
+          "valor": "paso por 1"
         }
       ],
       "notas": "Dos bucles seguidos: uno que llena y otro que recorre. Es el programa más largo de la evaluación y el que mejor enseña para qué sirve una lista.",

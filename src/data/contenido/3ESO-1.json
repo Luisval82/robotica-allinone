@@ -75,7 +75,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "rebotes · 0"
+        "valor": "rebotes = 0"
       },
       {
         "texto": "Reiniciar cronómetro",
@@ -104,7 +104,7 @@
       {
         "texto": "Cambiar variable por",
         "nivel": 1,
-        "valor": "rebotes · 1"
+        "valor": "rebotes por 1"
       },
       {
         "texto": "mover ↑ durante 10 rotaciones",
@@ -252,7 +252,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "vueltas · 0"
+          "valor": "vueltas = 0"
         },
         {
           "texto": "fijar A+B como motores en movimiento",
@@ -277,7 +277,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "vueltas · 1"
+          "valor": "vueltas por 1"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -602,7 +602,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "rebotes · 0"
+          "valor": "rebotes = 0"
         },
         {
           "texto": "Bucle infinito",
@@ -627,7 +627,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "rebotes · 1"
+          "valor": "rebotes por 1"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -746,7 +746,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "rebotes · 0"
+          "valor": "rebotes = 0"
         },
         {
           "texto": "Bucle infinito",
@@ -771,7 +771,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "rebotes · 1"
+          "valor": "rebotes por 1"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",

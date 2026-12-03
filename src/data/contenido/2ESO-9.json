@@ -77,7 +77,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "paso · 0"
+        "valor": "paso = 0"
       },
       {
         "texto": "Repetir bucle",
@@ -102,17 +102,17 @@
       {
         "texto": "Cambiar variable por",
         "nivel": 1,
-        "valor": "paso · 1"
+        "valor": "paso por 1"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "minimo · Elemento 1 de medidas"
+        "valor": "minimo = Elemento 1 de medidas"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "paso · 1"
+        "valor": "paso = 1"
       },
       {
         "texto": "Repetir bucle hasta",
@@ -127,12 +127,12 @@
       {
         "texto": "Fijar variable a",
         "nivel": 2,
-        "valor": "minimo · Elemento paso de medidas"
+        "valor": "minimo = Elemento paso de medidas"
       },
       {
         "texto": "Cambiar variable por",
         "nivel": 1,
-        "valor": "paso · 1"
+        "valor": "paso por 1"
       },
       {
         "texto": "escribir Hello",
@@ -198,7 +198,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "paso · 0"
+          "valor": "paso = 0"
         },
         {
           "texto": "Repetir bucle",
@@ -218,7 +218,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "paso · 1"
+          "valor": "paso por 1"
         }
       ],
       "notas": "Dieciocho pasos de diez grados son 180: media vuelta. El gráfico sale con un valle donde haya algo.",
@@ -249,7 +249,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "paso · 0"
+          "valor": "paso = 0"
         },
         {
           "texto": "Repetir bucle",
@@ -274,7 +274,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "paso · 1"
+          "valor": "paso por 1"
         },
         {
           "texto": "escribir Hello",
@@ -307,12 +307,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "minimo · Elemento 1 de medidas"
+          "valor": "minimo = Elemento 1 de medidas"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "paso · 1"
+          "valor": "paso = 1"
         },
         {
           "texto": "Repetir bucle hasta",
@@ -327,12 +327,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "minimo · Elemento paso de medidas"
+          "valor": "minimo = Elemento paso de medidas"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "paso · 1"
+          "valor": "paso por 1"
         },
         {
           "texto": "escribir Hello",
@@ -530,7 +530,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "paso · 0"
+          "valor": "paso = 0"
         },
         {
           "texto": "Repetir bucle",
@@ -555,17 +555,17 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "paso · 1"
+          "valor": "paso por 1"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "minimo · Elemento 1 de medidas"
+          "valor": "minimo = Elemento 1 de medidas"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "paso · 1"
+          "valor": "paso = 1"
         },
         {
           "texto": "Repetir bucle hasta",
@@ -580,12 +580,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "minimo · Elemento paso de medidas"
+          "valor": "minimo = Elemento paso de medidas"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "paso · 1"
+          "valor": "paso por 1"
         },
         {
           "texto": "escribir Hello",
@@ -616,7 +616,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "contados · 0"
+          "valor": "contados = 0"
         },
         {
           "texto": "A fijar velocidad al 75 %",
@@ -653,7 +653,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "contados · 1"
+          "valor": "contados por 1"
         },
         {
           "texto": "A encender ojos",

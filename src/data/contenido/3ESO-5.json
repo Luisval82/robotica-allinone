@@ -72,12 +72,12 @@
       {
         "texto": "Fijar variable a",
         "nivel": 2,
-        "valor": "decision · 1"
+        "valor": "decision = 1"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 2,
-        "valor": "decision · 2"
+        "valor": "decision = 2"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
@@ -192,12 +192,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "decision · 1"
+          "valor": "decision = 1"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "decision · 2"
+          "valor": "decision = 2"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -252,7 +252,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "decision · 0"
+          "valor": "decision = 0"
         },
         {
           "texto": "Si... entonces... Si no...",
@@ -262,12 +262,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 3,
-          "valor": "decision · 1"
+          "valor": "decision = 1"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 3,
-          "valor": "decision · 2"
+          "valor": "decision = 2"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -531,12 +531,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "decision · 1"
+          "valor": "decision = 1"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "decision · 2"
+          "valor": "decision = 2"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
@@ -625,7 +625,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "decision · 0"
+          "valor": "decision = 0"
         },
         {
           "texto": "Si... entonces... Si no...",
@@ -635,12 +635,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 3,
-          "valor": "decision · 1"
+          "valor": "decision = 1"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 3,
-          "valor": "decision · 2"
+          "valor": "decision = 2"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",

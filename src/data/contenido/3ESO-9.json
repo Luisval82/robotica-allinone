@@ -153,12 +153,12 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "fase · 0"
+        "valor": "fase = 0"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "pedido · 1"
+        "valor": "pedido = 1"
       },
       {
         "texto": "Cuando se inicia el programa",
@@ -176,7 +176,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 2,
-        "valor": "fase · 1"
+        "valor": "fase = 1"
       },
       {
         "texto": "Enviar mensaje",
@@ -215,7 +215,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "fase · 0"
+        "valor": "fase = 0"
       },
       {
         "texto": "Cuando se inicia el programa",
@@ -260,7 +260,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 0"
+          "valor": "fase = 0"
         },
         {
           "texto": "Bucle infinito",
@@ -274,7 +274,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "fase · 1"
+          "valor": "fase = 1"
         },
         {
           "texto": "Enviar mensaje",
@@ -487,12 +487,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "mayor · Elemento 1 de tiempos"
+          "valor": "mayor = Elemento 1 de tiempos"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "paso · 1"
+          "valor": "paso = 1"
         },
         {
           "texto": "Repetir bucle hasta",
@@ -507,12 +507,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "mayor · Elemento paso de tiempos"
+          "valor": "mayor = Elemento paso de tiempos"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valor": "paso · 1"
+          "valor": "paso por 1"
         },
         {
           "texto": "escribir Hello",
@@ -772,12 +772,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 0"
+          "valor": "fase = 0"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "pedido · 1"
+          "valor": "pedido = 1"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -795,7 +795,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "fase · 1"
+          "valor": "fase = 1"
         },
         {
           "texto": "Enviar mensaje",
@@ -824,7 +824,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 0"
+          "valor": "fase = 0"
         }
       ],
       "notas": "Seis pilas. El programa principal no mueve ni un motor: todo pasa por la librería. Es la mitad de la nota de la prueba.",
@@ -950,12 +950,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 0"
+          "valor": "fase = 0"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "pedido · 1"
+          "valor": "pedido = 1"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -973,7 +973,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "fase · 1"
+          "valor": "fase = 1"
         },
         {
           "texto": "Enviar mensaje",
@@ -1012,12 +1012,12 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 0,
-          "valor": "pedido · 1"
+          "valor": "pedido por 1"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 0"
+          "valor": "fase = 0"
         },
         {
           "texto": "Cuando se inicia el programa",

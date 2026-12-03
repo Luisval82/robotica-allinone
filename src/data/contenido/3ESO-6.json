@@ -79,7 +79,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "fase · 0"
+        "valor": "fase = 0"
       },
       {
         "texto": "Bucle infinito",
@@ -117,7 +117,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 2,
-        "valor": "fase · 1"
+        "valor": "fase = 1"
       },
       {
         "texto": "Esperar hasta que",
@@ -132,7 +132,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valor": "fase · 2"
+        "valor": "fase = 2"
       },
       {
         "texto": "A ir durante 1 rotaciones",
@@ -187,7 +187,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 0"
+          "valor": "fase = 0"
         },
         {
           "texto": "Bucle infinito",
@@ -224,7 +224,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 1"
+          "valor": "fase = 1"
         }
       ],
       "notas": "El dibujo cambia al pulsar. Es la demostración más clara de que una variable la ven todas las pilas.",
@@ -258,7 +258,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 0"
+          "valor": "fase = 0"
         },
         {
           "texto": "Bucle infinito",
@@ -292,7 +292,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 1"
+          "valor": "fase = 1"
         }
       ],
       "notas": "Ahora sí se queda parado: nadie manda avanzar mientras la fase no sea la suya.",
@@ -326,7 +326,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 0"
+          "valor": "fase = 0"
         },
         {
           "texto": "Bucle infinito",
@@ -360,7 +360,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 1"
+          "valor": "fase = 1"
         },
         {
           "texto": "Cuando está más próximo a",
@@ -370,7 +370,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 2"
+          "valor": "fase = 2"
         }
       ],
       "notas": "Aquí se cierra el problema que quedó abierto en la unidad 4. Vale la pena decirlo en voz alta.",
@@ -607,7 +607,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 0"
+          "valor": "fase = 0"
         },
         {
           "texto": "Bucle infinito",
@@ -645,7 +645,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "fase · 1"
+          "valor": "fase = 1"
         },
         {
           "texto": "Esperar hasta que",
@@ -660,7 +660,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 2"
+          "valor": "fase = 2"
         },
         {
           "texto": "A ir durante 1 rotaciones",
@@ -710,7 +710,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 0"
+          "valor": "fase = 0"
         },
         {
           "texto": "Bucle infinito",
@@ -748,7 +748,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valor": "fase · 1"
+          "valor": "fase = 1"
         },
         {
           "texto": "Esperar hasta que",
@@ -763,7 +763,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valor": "fase · 2"
+          "valor": "fase = 2"
         },
         {
           "texto": "A ir durante 1 rotaciones",
