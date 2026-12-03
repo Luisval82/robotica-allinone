@@ -241,6 +241,9 @@ src/components/layout/HeaderNav.tsx: error TS7026: JSX element implicitly has ty
 src/components/piezas/DibujoHub.tsx: error TS2307: Cannot find module 'react' or its corresponding type declarations.
 src/components/piezas/DibujoHub.tsx: error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
 src/components/piezas/DibujoHub.tsx: error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/piezas/DibujoViga.tsx: error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/piezas/DibujoViga.tsx: error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/components/piezas/DibujoViga.tsx: error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
 src/components/piezas/ProgramaBloques.tsx: error TS2307: Cannot find module 'react' or its corresponding type declarations.
 src/components/piezas/ProgramaBloques.tsx: error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
 src/components/piezas/ProgramaBloques.tsx: error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
