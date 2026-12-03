@@ -95,9 +95,7 @@
       {
         "texto": "Si... entonces...",
         "nivel": 1,
-        "valores": [
-          "¿Está más próximo a? E 20 cm"
-        ]
+        "valor": "¿Está más próximo a? E 20 cm"
       },
       {
         "texto": "parar movimiento",
@@ -106,9 +104,7 @@
       {
         "texto": "Tocar nota X segundos",
         "nivel": 2,
-        "valores": [
-          "60 · 0.5"
-        ]
+        "valor": "60 · 0.5"
       }
     ]
   },
@@ -144,9 +140,7 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Está más próximo a? E 20 cm"
-          ]
+          "valor": "¿Está más próximo a? E 20 cm"
         },
         {
           "texto": "parar movimiento",
@@ -204,9 +198,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "¿Está presionado? F"
-          ]
+          "valor": "¿Está presionado? F"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -251,16 +243,12 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Es de color negro? D"
-          ]
+          "valor": "¿Es de color negro? D"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 2,
-          "valores": [
-            "72 · 0.3"
-          ]
+          "valor": "72 · 0.3"
         },
         {
           "texto": "encender dibujo durante 2 segundos",
@@ -307,9 +295,7 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Está más próximo a? E 15 cm"
-          ]
+          "valor": "¿Está más próximo a? E 15 cm"
         },
         {
           "texto": "parar movimiento",
@@ -318,9 +304,7 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Está presionado? F"
-          ]
+          "valor": "¿Está presionado? F"
         },
         {
           "texto": "empezar a mover a ↑",
@@ -514,9 +498,7 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Está más próximo a? E 20 cm"
-          ]
+          "valor": "¿Está más próximo a? E 20 cm"
         },
         {
           "texto": "parar movimiento",
@@ -525,9 +507,7 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 2,
-          "valores": [
-            "60 · 0.5"
-          ]
+          "valor": "60 · 0.5"
         }
       ],
       "notas": "Lo que se corrige es la sangría: el «Si» dentro del bucle y las dos acciones dentro del «Si».",
@@ -590,9 +570,7 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Está presionado? F"
-          ]
+          "valor": "¿Está presionado? F"
         },
         {
           "texto": "empezar a mover a ↑",
@@ -604,9 +582,7 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Está más próximo a? E 15 cm"
-          ]
+          "valor": "¿Está más próximo a? E 15 cm"
         },
         {
           "texto": "parar movimiento",
@@ -615,9 +591,7 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Es de color rojo? D"
-          ]
+          "valor": "¿Es de color rojo? D"
         },
         {
           "texto": "poner luz del botón central en rojo",

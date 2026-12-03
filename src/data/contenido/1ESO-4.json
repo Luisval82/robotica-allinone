@@ -96,9 +96,7 @@
       {
         "texto": "Esperar X segundos",
         "nivel": 1,
-        "valores": [
-          "0.3"
-        ]
+        "valor": "0.3"
       },
       {
         "texto": "apagar píxeles",
@@ -107,9 +105,7 @@
       {
         "texto": "Esperar X segundos",
         "nivel": 1,
-        "valores": [
-          "0.3"
-        ]
+        "valor": "0.3"
       }
     ]
   },
@@ -127,23 +123,17 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "4"
-          ]
+          "valor": "4"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 1,
-          "valores": [
-            "60 · 0.3"
-          ]
+          "valor": "60 · 0.3"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         }
       ],
       "notas": "Si meten la espera fuera del bucle, suenan las cuatro notas de golpe y luego esperan. Es el error típico y se oye."
@@ -161,9 +151,7 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "6"
-          ]
+          "valor": "6"
         },
         {
           "texto": "encender dibujo",
@@ -175,9 +163,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         },
         {
           "texto": "apagar píxeles",
@@ -186,9 +172,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         }
       ],
       "notas": "Con el bloque de «encender dibujo» sin tiempo hace falta apagarlo a mano. Esa es la gracia del ejercicio."
@@ -213,9 +197,7 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "3"
-          ]
+          "valor": "3"
         },
         {
           "texto": "fijar brillo de píxeles al 75 %",
@@ -227,9 +209,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         },
         {
           "texto": "fijar brillo de píxeles al 75 %",
@@ -241,9 +221,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         }
       ],
       "notas": "Lo importante es qué va dentro y qué va fuera: encender el dibujo dentro del bucle no cambia nada, pero sobra."
@@ -275,9 +253,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         }
       ],
       "notas": "Primera vez que ven un programa que no acaba. Conviene enseñarles a pararlo antes de que se agobien."
@@ -457,9 +433,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         },
         {
           "texto": "apagar píxeles",
@@ -468,9 +442,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         }
       ],
       "notas": "El motor se arranca antes del bucle, no dentro. Dentro se reiniciaría en cada vuelta."
@@ -486,9 +458,7 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "5"
-          ]
+          "valor": "5"
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -500,16 +470,12 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 1,
-          "valores": [
-            "72 · 0.2"
-          ]
+          "valor": "72 · 0.2"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -521,9 +487,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         }
       ],
       "notas": "Cinco bloques dentro del bucle. Si alguno se queda fuera, la alarma pierde el ritmo y se nota.",

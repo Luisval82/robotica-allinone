@@ -65,9 +65,7 @@
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "avanzar baldosas (baldosas)"
-        ]
+        "valor": "avanzar baldosas (baldosas)"
       },
       {
         "texto": "mover ↑ durante 10 rotaciones",
@@ -81,58 +79,42 @@
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "horquilla (altura)"
-        ]
+        "valor": "horquilla (altura)"
       },
       {
         "texto": "Ir a la posición relativa del motor a velocidad",
         "nivel": 1,
-        "valores": [
-          "C · altura · 25"
-        ]
+        "valor": "C · altura · 25"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "servir (bahia)"
-        ]
+        "valor": "servir (bahia)"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "avanzar baldosas (bahia)"
-        ]
+        "valor": "avanzar baldosas (bahia)"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "horquilla (0)"
-        ]
+        "valor": "horquilla (0)"
       },
       {
         "texto": "Esperar hasta que",
         "nivel": 1,
-        "valores": [
-          "¿Está más próximo a? E 10 cm"
-        ]
+        "valor": "¿Está más próximo a? E 10 cm"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "horquilla (120)"
-        ]
+        "valor": "horquilla (120)"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "avanzar baldosas (bahia × -1)"
-        ]
+        "valor": "avanzar baldosas (bahia × -1)"
       },
       {
         "texto": "Cuando se inicia el programa",
@@ -148,9 +130,7 @@
       {
         "texto": "Fijar motores de movimiento para que frenen al parar",
         "nivel": 0,
-        "valores": [
-          "frenar"
-        ]
+        "valor": "frenar"
       },
       {
         "texto": "fijar 1 rotación del motor en 17.5 cm recorridos",
@@ -163,30 +143,22 @@
       {
         "texto": "Fijar aceleración del motor",
         "nivel": 0,
-        "valores": [
-          "C · suave"
-        ]
+        "valor": "C · suave"
       },
       {
         "texto": "Fijar la posición relativa en…",
         "nivel": 0,
-        "valores": [
-          "C · 0"
-        ]
+        "valor": "C · 0"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "fase · 0"
-        ]
+        "valor": "fase · 0"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "pedido · 1"
-        ]
+        "valor": "pedido · 1"
       },
       {
         "texto": "Cuando se inicia el programa",
@@ -199,37 +171,27 @@
       {
         "texto": "Si... entonces...",
         "nivel": 1,
-        "valores": [
-          "¿Está presionado? F"
-        ]
+        "valor": "¿Está presionado? F"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 2,
-        "valores": [
-          "fase · 1"
-        ]
+        "valor": "fase · 1"
       },
       {
         "texto": "Enviar mensaje",
         "nivel": 2,
-        "valores": [
-          "servir"
-        ]
+        "valor": "servir"
       },
       {
         "texto": "Esperar hasta que",
         "nivel": 2,
-        "valores": [
-          "Presión F < 10"
-        ]
+        "valor": "Presión F < 10"
       },
       {
         "texto": "Cuando se reciba el mensaje",
         "nivel": 0,
-        "valores": [
-          "servir"
-        ]
+        "valor": "servir"
       },
       {
         "texto": "Reiniciar cronómetro",
@@ -238,30 +200,22 @@
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "servir (pedido)"
-        ]
+        "valor": "servir (pedido)"
       },
       {
         "texto": "Añadir elemento a lista",
         "nivel": 0,
-        "valores": [
-          "servidos · pedido"
-        ]
+        "valor": "servidos · pedido"
       },
       {
         "texto": "Añadir elemento a lista",
         "nivel": 0,
-        "valores": [
-          "tiempos · Cronómetro"
-        ]
+        "valor": "tiempos · Cronómetro"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "fase · 0"
-        ]
+        "valor": "fase · 0"
       },
       {
         "texto": "Cuando se inicia el programa",
@@ -274,9 +228,7 @@
       {
         "texto": "Si... entonces... Si no...",
         "nivel": 1,
-        "valores": [
-          "fase = 1"
-        ]
+        "valor": "fase = 1"
       },
       {
         "texto": "encender dibujo",
@@ -308,9 +260,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 0"
-          ]
+          "valor": "fase · 0"
         },
         {
           "texto": "Bucle infinito",
@@ -319,37 +269,27 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Está presionado? F"
-          ]
+          "valor": "¿Está presionado? F"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "fase · 1"
-          ]
+          "valor": "fase · 1"
         },
         {
           "texto": "Enviar mensaje",
           "nivel": 2,
-          "valores": [
-            "servir"
-          ]
+          "valor": "servir"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 2,
-          "valores": [
-            "Presión F < 10"
-          ]
+          "valor": "Presión F < 10"
         },
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "servir"
-          ]
+          "valor": "servir"
         },
         {
           "texto": "escribir Hello",
@@ -361,12 +301,19 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "72 · 0.3"
-          ]
+          "valor": "72 · 0.3"
         }
       ],
-      "notas": "Mensaje y estado juntos: el aviso arranca el trabajo y la fase dice que está en marcha."
+      "notas": "Mensaje y estado juntos: el aviso arranca el trabajo y la fase dice que está en marcha.",
+      "pasos": [
+        {
+          "texto": "Pon la fase a 0 y haz dos pilas",
+          "hijos": [
+            "En una, repite sin parar comprobar el sensor de fuerza, poner la fase a 1, mandar el mensaje servir y esperar a que se suelte",
+            "En la otra, al recibir servir, escribe PEDIDO y toca una nota"
+          ]
+        }
+      ]
     },
     {
       "practica": 2,
@@ -377,9 +324,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avanzar baldosas (baldosas)"
-          ]
+          "valor": "avanzar baldosas (baldosas)"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -393,58 +338,42 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "horquilla (altura)"
-          ]
+          "valor": "horquilla (altura)"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 1,
-          "valores": [
-            "C · altura · 25"
-          ]
+          "valor": "C · altura · 25"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "servir (bahia)"
-          ]
+          "valor": "servir (bahia)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "avanzar baldosas (bahia)"
-          ]
+          "valor": "avanzar baldosas (bahia)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "horquilla (0)"
-          ]
+          "valor": "horquilla (0)"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "¿Está más próximo a? E 10 cm"
-          ]
+          "valor": "¿Está más próximo a? E 10 cm"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "horquilla (120)"
-          ]
+          "valor": "horquilla (120)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "avanzar baldosas (bahia × -1)"
-          ]
+          "valor": "avanzar baldosas (bahia × -1)"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -460,16 +389,12 @@
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "C · 0"
-          ]
+          "valor": "C · 0"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "servir (2)"
-          ]
+          "valor": "servir (2)"
         }
       ],
       "notas": "La cuenta de la bahía va dentro del bloque. Llamarlo con 1, 2 o 3 sirve las tres bahías sin tocar nada.",
@@ -488,7 +413,18 @@
             "marca": "vuelve a la salida"
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Marca las tres bahías del almacén en tres crucetas seguidas, a una, dos y tres baldosas de la salida"
+        },
+        {
+          "texto": "Crea el bloque avanzar baldosas y el bloque horquilla con hueco de altura"
+        },
+        {
+          "texto": "Crea después servir con un hueco de bahía que avance tantas baldosas como diga la bahía, baje la horquilla, espere a tener la carga a menos de 10 centímetros, la suba y vuelva"
+        }
+      ]
     },
     {
       "practica": 3,
@@ -499,9 +435,7 @@
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "servir"
-          ]
+          "valor": "servir"
         },
         {
           "texto": "Reiniciar cronómetro",
@@ -510,23 +444,17 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "servir (pedido)"
-          ]
+          "valor": "servir (pedido)"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "servidos · pedido"
-          ]
+          "valor": "servidos · pedido"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "tiempos · Cronómetro"
-          ]
+          "valor": "tiempos · Cronómetro"
         },
         {
           "texto": "escribir Hello",
@@ -536,7 +464,15 @@
           ]
         }
       ],
-      "notas": "Dos listas en paralelo: la posición 3 de una y de la otra hablan del mismo pedido."
+      "notas": "Dos listas en paralelo: la posición 3 de una y de la otra hablan del mismo pedido.",
+      "pasos": [
+        {
+          "texto": "Al terminar de servir, añade el número de pedido a la lista servidos y el cronómetro a la lista tiempos"
+        },
+        {
+          "texto": "Escribe después cuántos pedidos llevas"
+        }
+      ]
     },
     {
       "practica": 4,
@@ -551,44 +487,32 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "mayor · Elemento 1 de tiempos"
-          ]
+          "valor": "mayor · Elemento 1 de tiempos"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso · 1"
         },
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "paso > Longitud de lista tiempos"
-          ]
+          "valor": "paso > Longitud de lista tiempos"
         },
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "Elemento paso de tiempos > mayor"
-          ]
+          "valor": "Elemento paso de tiempos > mayor"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "mayor · Elemento paso de tiempos"
-          ]
+          "valor": "mayor · Elemento paso de tiempos"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso · 1"
         },
         {
           "texto": "escribir Hello",
@@ -598,7 +522,15 @@
           ]
         }
       ],
-      "notas": "El mismo algoritmo de la unidad 7 aplicado a los tiempos. Ya lo tienen aprendido y aquí se ve para qué servía."
+      "notas": "El mismo algoritmo de la unidad 7 aplicado a los tiempos. Ya lo tienen aprendido y aquí se ve para qué servía.",
+      "pasos": [
+        {
+          "texto": "Busca en la lista tiempos ya llena el valor más grande recorriéndola con un índice"
+        },
+        {
+          "texto": "Escribe el resultado al terminar"
+        }
+      ]
     }
   ],
   "construccion": {
@@ -631,6 +563,26 @@
       {
         "titulo": "La prueba en vacío",
         "texto": "Antes de programar, empuja el robot a mano hasta la bahía tres y vuelve, con la horquilla arriba. Si roza, se engancha o cabecea, arréglalo: el programa no arregla un montaje que no pasa."
+      }
+    ],
+    "materiales": [
+      {
+        "pieza": "motor-grande"
+      },
+      {
+        "pieza": "marco",
+        "cantidad": 2
+      },
+      {
+        "pieza": "viga",
+        "cantidad": 10
+      },
+      {
+        "pieza": "eje",
+        "cantidad": 2
+      },
+      {
+        "pieza": "pasador"
       }
     ]
   },
@@ -732,9 +684,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avanzar baldosas (baldosas)"
-          ]
+          "valor": "avanzar baldosas (baldosas)"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -748,58 +698,42 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "horquilla (altura)"
-          ]
+          "valor": "horquilla (altura)"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 1,
-          "valores": [
-            "C · altura · 25"
-          ]
+          "valor": "C · altura · 25"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "servir (bahia)"
-          ]
+          "valor": "servir (bahia)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "avanzar baldosas (bahia)"
-          ]
+          "valor": "avanzar baldosas (bahia)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "horquilla (0)"
-          ]
+          "valor": "horquilla (0)"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "¿Está más próximo a? E 10 cm"
-          ]
+          "valor": "¿Está más próximo a? E 10 cm"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "horquilla (120)"
-          ]
+          "valor": "horquilla (120)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "avanzar baldosas (bahia × -1)"
-          ]
+          "valor": "avanzar baldosas (bahia × -1)"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -815,9 +749,7 @@
         {
           "texto": "Fijar motores de movimiento para que frenen al parar",
           "nivel": 0,
-          "valores": [
-            "frenar"
-          ]
+          "valor": "frenar"
         },
         {
           "texto": "fijar 1 rotación del motor en 17.5 cm recorridos",
@@ -830,30 +762,22 @@
         {
           "texto": "Fijar aceleración del motor",
           "nivel": 0,
-          "valores": [
-            "C · suave"
-          ]
+          "valor": "C · suave"
         },
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "C · 0"
-          ]
+          "valor": "C · 0"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 0"
-          ]
+          "valor": "fase · 0"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "pedido · 1"
-          ]
+          "valor": "pedido · 1"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -866,37 +790,27 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Está presionado? F"
-          ]
+          "valor": "¿Está presionado? F"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "fase · 1"
-          ]
+          "valor": "fase · 1"
         },
         {
           "texto": "Enviar mensaje",
           "nivel": 2,
-          "valores": [
-            "servir"
-          ]
+          "valor": "servir"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 2,
-          "valores": [
-            "Presión F < 10"
-          ]
+          "valor": "Presión F < 10"
         },
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "servir"
-          ]
+          "valor": "servir"
         },
         {
           "texto": "Reiniciar cronómetro",
@@ -905,16 +819,12 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "servir (pedido)"
-          ]
+          "valor": "servir (pedido)"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 0"
-          ]
+          "valor": "fase · 0"
         }
       ],
       "notas": "Seis pilas. El programa principal no mueve ni un motor: todo pasa por la librería. Es la mitad de la nota de la prueba.",
@@ -937,7 +847,21 @@
             "marca": "fase = 0, listo para el siguiente"
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Crea los bloques avanzar baldosas, horquilla y servir con hueco de bahía, con las bahías en tres crucetas a una, dos y tres baldosas"
+        },
+        {
+          "texto": "En la pila de arranque, prepara la base con el frenado y la vuelta de rueda, pon la aceleración del motor C en suave, su posición a 0, la fase a 0 y el pedido a 1"
+        },
+        {
+          "texto": "En la pila de mando, repite sin parar comprobar el sensor de fuerza, poner la fase a 1, mandar servir y esperar a que se suelte"
+        },
+        {
+          "texto": "En la pila del mensaje servir, reinicia el cronómetro, llama a servir con el pedido y pon la fase a 0"
+        }
+      ]
     },
     {
       "titulo": "El registro del turno completo",
@@ -946,9 +870,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avanzar baldosas (baldosas)"
-          ]
+          "valor": "avanzar baldosas (baldosas)"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -962,58 +884,42 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "horquilla (altura)"
-          ]
+          "valor": "horquilla (altura)"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 1,
-          "valores": [
-            "C · altura · 25"
-          ]
+          "valor": "C · altura · 25"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "servir (bahia)"
-          ]
+          "valor": "servir (bahia)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "avanzar baldosas (bahia)"
-          ]
+          "valor": "avanzar baldosas (bahia)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "horquilla (0)"
-          ]
+          "valor": "horquilla (0)"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "¿Está más próximo a? E 10 cm"
-          ]
+          "valor": "¿Está más próximo a? E 10 cm"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "horquilla (120)"
-          ]
+          "valor": "horquilla (120)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "avanzar baldosas (bahia × -1)"
-          ]
+          "valor": "avanzar baldosas (bahia × -1)"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -1029,37 +935,27 @@
         {
           "texto": "Fijar motores de movimiento para que frenen al parar",
           "nivel": 0,
-          "valores": [
-            "frenar"
-          ]
+          "valor": "frenar"
         },
         {
           "texto": "Fijar aceleración del motor",
           "nivel": 0,
-          "valores": [
-            "C · suave"
-          ]
+          "valor": "C · suave"
         },
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "C · 0"
-          ]
+          "valor": "C · 0"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 0"
-          ]
+          "valor": "fase · 0"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "pedido · 1"
-          ]
+          "valor": "pedido · 1"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -1072,37 +968,27 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Está presionado? F"
-          ]
+          "valor": "¿Está presionado? F"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "fase · 1"
-          ]
+          "valor": "fase · 1"
         },
         {
           "texto": "Enviar mensaje",
           "nivel": 2,
-          "valores": [
-            "servir"
-          ]
+          "valor": "servir"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 2,
-          "valores": [
-            "Presión F < 10"
-          ]
+          "valor": "Presión F < 10"
         },
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "servir"
-          ]
+          "valor": "servir"
         },
         {
           "texto": "Reiniciar cronómetro",
@@ -1111,37 +997,27 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "servir (pedido)"
-          ]
+          "valor": "servir (pedido)"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "servidos · pedido"
-          ]
+          "valor": "servidos · pedido"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "tiempos · Cronómetro"
-          ]
+          "valor": "tiempos · Cronómetro"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 0,
-          "valores": [
-            "pedido · 1"
-          ]
+          "valor": "pedido · 1"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 0"
-          ]
+          "valor": "fase · 0"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -1154,9 +1030,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "fase = 1"
-          ]
+          "valor": "fase = 1"
         },
         {
           "texto": "encender dibujo",
@@ -1206,7 +1080,15 @@
             "marca": "apunta y sube el pedido"
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Con el almacén de tres bahías en sus crucetas, amplía el proyecto para que, al acabar cada pedido, se apunte el número en la lista servidos y el cronómetro en la lista tiempos, y se suba el pedido en uno"
+        },
+        {
+          "texto": "Añade una pila de panel que enseñe la flecha si la fase es 1 y el cuadrado si no, y escriba cuántos pedidos van servidos"
+        }
+      ]
     }
   ]
 }

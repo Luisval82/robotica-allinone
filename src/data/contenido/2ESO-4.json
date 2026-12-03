@@ -57,9 +57,7 @@
       {
         "texto": "Fijar la posición relativa en…",
         "nivel": 0,
-        "valores": [
-          "A · 0"
-        ]
+        "valor": "A · 0"
       },
       {
         "texto": "A fijar velocidad al 75 %",
@@ -80,16 +78,12 @@
       {
         "texto": "Repetir bucle hasta",
         "nivel": 0,
-        "valores": [
-          "¿Está más próximo a? E 30 cm"
-        ]
+        "valor": "¿Está más próximo a? E 30 cm"
       },
       {
         "texto": "Esperar X segundos",
         "nivel": 1,
-        "valores": [
-          "0.05"
-        ]
+        "valor": "0.05"
       },
       {
         "texto": "A parar motor",
@@ -101,9 +95,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "angulo · A posición"
-        ]
+        "valor": "angulo · A posición"
       },
       {
         "texto": "escribir Hello",
@@ -115,16 +107,12 @@
       {
         "texto": "Esperar X segundos",
         "nivel": 0,
-        "valores": [
-          "2"
-        ]
+        "valor": "2"
       },
       {
         "texto": "Ir a la posición relativa del motor a velocidad",
         "nivel": 0,
-        "valores": [
-          "A · 0 · 25"
-        ]
+        "valor": "A · 0 · 25"
       }
     ]
   },
@@ -174,16 +162,12 @@
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "A · 0"
-          ]
+          "valor": "A · 0"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "3"
-          ]
+          "valor": "3"
         },
         {
           "texto": "escribir Hello",
@@ -219,9 +203,7 @@
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "A · 0"
-          ]
+          "valor": "A · 0"
         },
         {
           "texto": "A ir durante 1 rotaciones",
@@ -236,16 +218,12 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 0,
-          "valores": [
-            "A · 0 · 30"
-          ]
+          "valor": "A · 0 · 30"
         }
       ],
       "notas": "Lo interesante es moverlo también con la mano entre medias: vuelve igual, porque la posición no se pierde.",
@@ -274,9 +252,7 @@
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "A · 0"
-          ]
+          "valor": "A · 0"
         },
         {
           "texto": "A fijar velocidad al 75 %",
@@ -297,16 +273,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "¿Está más próximo a? E 30 cm"
-          ]
+          "valor": "¿Está más próximo a? E 30 cm"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.05"
-          ]
+          "valor": "0.05"
         },
         {
           "texto": "A parar motor",
@@ -318,9 +290,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "angulo · A posición"
-          ]
+          "valor": "angulo · A posición"
         },
         {
           "texto": "escribir Hello",
@@ -503,9 +473,7 @@
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "A · 0"
-          ]
+          "valor": "A · 0"
         },
         {
           "texto": "A fijar velocidad al 75 %",
@@ -526,16 +494,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "¿Está más próximo a? E 30 cm"
-          ]
+          "valor": "¿Está más próximo a? E 30 cm"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.05"
-          ]
+          "valor": "0.05"
         },
         {
           "texto": "A parar motor",
@@ -547,9 +511,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "angulo · A posición"
-          ]
+          "valor": "angulo · A posición"
         },
         {
           "texto": "escribir Hello",
@@ -561,16 +523,12 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "2"
-          ]
+          "valor": "2"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 0,
-          "valores": [
-            "A · 0 · 25"
-          ]
+          "valor": "A · 0 · 25"
         }
       ],
       "notas": "La vuelta al cero es lo que se corrige: tiene que ser el bloque de ir a la posición, no un giro hacia atrás.",
@@ -600,51 +558,37 @@
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "A · 0"
-          ]
+          "valor": "A · 0"
         },
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "B · 0"
-          ]
+          "valor": "B · 0"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 0,
-          "valores": [
-            "B · 45 · 30"
-          ]
+          "valor": "B · 45 · 30"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 0,
-          "valores": [
-            "A · 90 · 30"
-          ]
+          "valor": "A · 90 · 30"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 0,
-          "valores": [
-            "B · 0 · 30"
-          ]
+          "valor": "B · 0 · 30"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 0,
-          "valores": [
-            "A · 0 · 30"
-          ]
+          "valor": "A · 0 · 30"
         }
       ],
       "notas": "Dos motores con su propio cero cada uno. Repetido diez veces seguidas, el brazo acaba exactamente donde empezó.",

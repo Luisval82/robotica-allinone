@@ -18,10 +18,28 @@ BLOQUES_JSON = RAIZ / "src/data/bloques.json"
 
 
 def b(texto, nivel=0, *valores):
-    """Una fila de programa: el bloque, su sangría y lo que va en sus huecos."""
+    """Una fila de programa: el bloque, su sangría y lo que va en sus huecos.
+
+    El valor va a «valores» o a «valor» según el bloque, y no es un capricho:
+
+    - Un bloque CON partes (src/data/bloques.json) está dibujado pieza a pieza,
+      como en la app de SPIKE. Sus huecos se rellenan en orden desde «valores».
+    - Un bloque SIN partes se pinta con su nombre y UN hueco detrás, y ese
+      hueco sale de «valor». Es lo que lee ProgramBlocks (BlockBody) y también
+      el visor de bloques de LEGO.
+
+    Durante mucho tiempo todo fue a «valores», y en los bloques sin partes eso
+    quería decir que no lo leía nadie: 809 de las 1728 filas del temario
+    guardaban un número que no se enseñaba en ninguna pantalla. De ahí que
+    «esperar 2 segundos» saliera sin el 2.
+    """
     fila = {"texto": texto, "nivel": nivel}
     if valores:
-        fila["valores"] = [str(v) for v in valores]
+        texto_valores = [str(v) for v in valores]
+        if CATALOGO.get(texto, {}).get("partes"):
+            fila["valores"] = texto_valores
+        else:
+            fila["valor"] = " · ".join(texto_valores)
     return fila
 
 

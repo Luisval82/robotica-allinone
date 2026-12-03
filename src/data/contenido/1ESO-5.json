@@ -87,9 +87,7 @@
       {
         "texto": "Repetir bucle",
         "nivel": 0,
-        "valores": [
-          "4"
-        ]
+        "valor": "4"
       },
       {
         "texto": "mover ↑ durante 10 rotaciones",
@@ -189,9 +187,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -302,9 +298,7 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "4"
-          ]
+          "valor": "4"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -555,9 +549,7 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "4"
-          ]
+          "valor": "4"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -682,9 +674,7 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "67 · 0.5"
-          ]
+          "valor": "67 · 0.5"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",

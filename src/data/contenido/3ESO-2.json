@@ -79,30 +79,22 @@
       {
         "texto": "Esperar hasta que",
         "nivel": 1,
-        "valores": [
-          "Presión F > 30"
-        ]
+        "valor": "Presión F > 30"
       },
       {
         "texto": "Enviar mensaje",
         "nivel": 1,
-        "valores": [
-          "ir"
-        ]
+        "valor": "ir"
       },
       {
         "texto": "Esperar hasta que",
         "nivel": 1,
-        "valores": [
-          "Presión F < 10"
-        ]
+        "valor": "Presión F < 10"
       },
       {
         "texto": "Cuando se reciba el mensaje",
         "nivel": 0,
-        "valores": [
-          "ir"
-        ]
+        "valor": "ir"
       },
       {
         "texto": "empezar a mover a ↑",
@@ -114,9 +106,7 @@
       {
         "texto": "Esperar hasta que",
         "nivel": 0,
-        "valores": [
-          "Distancia E < 10"
-        ]
+        "valor": "Distancia E < 10"
       },
       {
         "texto": "parar movimiento",
@@ -125,9 +115,7 @@
       {
         "texto": "Enviar mensaje y esperar",
         "nivel": 0,
-        "valores": [
-          "agarrar"
-        ]
+        "valor": "agarrar"
       },
       {
         "texto": "mover ↑ durante 10 rotaciones",
@@ -141,9 +129,7 @@
       {
         "texto": "Cuando se reciba el mensaje",
         "nivel": 0,
-        "valores": [
-          "agarrar"
-        ]
+        "valor": "agarrar"
       },
       {
         "texto": "A fijar velocidad al 75 %",
@@ -166,9 +152,7 @@
       {
         "texto": "Tocar nota X segundos",
         "nivel": 0,
-        "valores": [
-          "72 · 0.3"
-        ]
+        "valor": "72 · 0.3"
       }
     ]
   },
@@ -186,30 +170,22 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "Presión F > 30"
-          ]
+          "valor": "Presión F > 30"
         },
         {
           "texto": "Enviar mensaje",
           "nivel": 0,
-          "valores": [
-            "sonar"
-          ]
+          "valor": "sonar"
         },
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "sonar"
-          ]
+          "valor": "sonar"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "72 · 0.3"
-          ]
+          "valor": "72 · 0.3"
         },
         {
           "texto": "encender dibujo durante 2 segundos",
@@ -220,7 +196,16 @@
           ]
         }
       ],
-      "notas": "Dos pilas y un nombre compartido. Si no suena, casi siempre es que el nombre está escrito distinto en los dos sitios."
+      "notas": "Dos pilas y un nombre compartido. Si no suena, casi siempre es que el nombre está escrito distinto en los dos sitios.",
+      "pasos": [
+        {
+          "texto": "Haz dos pilas",
+          "hijos": [
+            "En la primera, espera a que se apriete el sensor de fuerza y manda el mensaje sonar",
+            "En la segunda, con el sombrero de ese mensaje, toca una nota y enciende un dibujo un segundo"
+          ]
+        }
+      ]
     },
     {
       "practica": 2,
@@ -235,9 +220,7 @@
         {
           "texto": "Enviar mensaje",
           "nivel": 0,
-          "valores": [
-            "girar"
-          ]
+          "valor": "girar"
         },
         {
           "texto": "escribir Hello",
@@ -249,9 +232,7 @@
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "girar"
-          ]
+          "valor": "girar"
         },
         {
           "texto": "A fijar velocidad al 75 %",
@@ -272,7 +253,15 @@
           ]
         }
       ],
-      "notas": "El YA sale enseguida, con el motor aún girando. Es la prueba de que las dos pilas van a la vez."
+      "notas": "El YA sale enseguida, con el motor aún girando. Es la prueba de que las dos pilas van a la vez.",
+      "pasos": [
+        {
+          "texto": "Manda el mensaje girar y, sin esperar, escribe YA en la pantalla"
+        },
+        {
+          "texto": "Mueve el motor C una vuelta entera despacio en la pila que recibe el mensaje"
+        }
+      ]
     },
     {
       "practica": 3,
@@ -287,9 +276,7 @@
         {
           "texto": "Enviar mensaje y esperar",
           "nivel": 0,
-          "valores": [
-            "girar"
-          ]
+          "valor": "girar"
         },
         {
           "texto": "escribir Hello",
@@ -301,9 +288,7 @@
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "girar"
-          ]
+          "valor": "girar"
         },
         {
           "texto": "A fijar velocidad al 75 %",
@@ -324,7 +309,15 @@
           ]
         }
       ],
-      "notas": "Los dos programas anteriores se diferencian en un bloque y se comportan al revés. Vale la pena ponerlos uno al lado del otro."
+      "notas": "Los dos programas anteriores se diferencian en un bloque y se comportan al revés. Vale la pena ponerlos uno al lado del otro.",
+      "pasos": [
+        {
+          "texto": "Repite lo anterior cambiando a enviar mensaje y esperar"
+        },
+        {
+          "texto": "Comprueba que el texto YA no sale hasta que el motor ha terminado de girar"
+        }
+      ]
     },
     {
       "practica": 4,
@@ -339,9 +332,7 @@
         {
           "texto": "Enviar mensaje y esperar",
           "nivel": 0,
-          "valores": [
-            "uno"
-          ]
+          "valor": "uno"
         },
         {
           "texto": "escribir Hello",
@@ -353,30 +344,22 @@
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "uno"
-          ]
+          "valor": "uno"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "60 · 0.4"
-          ]
+          "valor": "60 · 0.4"
         },
         {
           "texto": "Enviar mensaje y esperar",
           "nivel": 0,
-          "valores": [
-            "dos"
-          ]
+          "valor": "dos"
         },
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "dos"
-          ]
+          "valor": "dos"
         },
         {
           "texto": "encender dibujo durante 2 segundos",
@@ -387,7 +370,17 @@
           ]
         }
       ],
-      "notas": "Una cadena de relevos. Si usan el enviar normal, el FIN sale el primero y se ve el fallo de golpe."
+      "notas": "Una cadena de relevos. Si usan el enviar normal, el FIN sale el primero y se ve el fallo de golpe.",
+      "pasos": [
+        {
+          "texto": "Haz tres pilas encadenadas",
+          "hijos": [
+            "La primera manda el mensaje uno esperando y luego escribe FIN",
+            "La del mensaje uno toca una nota y manda el mensaje dos esperando",
+            "La del mensaje dos enciende un dibujo un segundo"
+          ]
+        }
+      ]
     }
   ],
   "construccion": {
@@ -416,6 +409,32 @@
       {
         "titulo": "La prueba de la pinza",
         "texto": "Gira el motor grande a mano media vuelta en los dos sentidos. Si las mordazas se atascan o se salen del eje, arréglalo antes de programar: el programa no puede corregir un montaje que roza."
+      }
+    ],
+    "materiales": [
+      {
+        "pieza": "motor-grande"
+      },
+      {
+        "pieza": "fuerza"
+      },
+      {
+        "pieza": "distancia"
+      },
+      {
+        "pieza": "marco",
+        "cantidad": 2
+      },
+      {
+        "pieza": "viga",
+        "cantidad": 6
+      },
+      {
+        "pieza": "eje",
+        "cantidad": 2
+      },
+      {
+        "pieza": "pasador"
       }
     ]
   },
@@ -539,30 +558,22 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Presión F > 30"
-          ]
+          "valor": "Presión F > 30"
         },
         {
           "texto": "Enviar mensaje",
           "nivel": 1,
-          "valores": [
-            "ir"
-          ]
+          "valor": "ir"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Presión F < 10"
-          ]
+          "valor": "Presión F < 10"
         },
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "ir"
-          ]
+          "valor": "ir"
         },
         {
           "texto": "empezar a mover a ↑",
@@ -574,9 +585,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "Distancia E < 10"
-          ]
+          "valor": "Distancia E < 10"
         },
         {
           "texto": "parar movimiento",
@@ -585,9 +594,7 @@
         {
           "texto": "Enviar mensaje y esperar",
           "nivel": 0,
-          "valores": [
-            "agarrar"
-          ]
+          "valor": "agarrar"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -601,9 +608,7 @@
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "agarrar"
-          ]
+          "valor": "agarrar"
         },
         {
           "texto": "A fijar velocidad al 75 %",
@@ -626,12 +631,24 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "72 · 0.3"
-          ]
+          "valor": "72 · 0.3"
         }
       ],
-      "notas": "Tres pilas y dos mensajes. El de agarrar tiene que ser con espera: si no, el robot retrocede con la pinza abierta."
+      "notas": "Tres pilas y dos mensajes. El de agarrar tiene que ser con espera: si no, el robot retrocede con la pinza abierta.",
+      "pasos": [
+        {
+          "texto": "Haz tres pilas"
+        },
+        {
+          "texto": "En la de mando, repite sin parar esperar a que se apriete el sensor de fuerza, mandar el mensaje ir y esperar a que se suelte"
+        },
+        {
+          "texto": "En la de conducción, al recibir ir, avanza hasta tener algo a menos de 10 centímetros, para, manda agarrar esperando y retrocede 30 centímetros"
+        },
+        {
+          "texto": "En la de la pinza, al recibir agarrar, cierra el motor C cuatro décimas de vuelta y toca una nota"
+        }
+      ]
     },
     {
       "titulo": "La descarga de vuelta",
@@ -662,30 +679,22 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Presión F > 30"
-          ]
+          "valor": "Presión F > 30"
         },
         {
           "texto": "Enviar mensaje",
           "nivel": 1,
-          "valores": [
-            "ir"
-          ]
+          "valor": "ir"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Presión F < 10"
-          ]
+          "valor": "Presión F < 10"
         },
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "ir"
-          ]
+          "valor": "ir"
         },
         {
           "texto": "empezar a mover a ↑",
@@ -697,9 +706,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "Distancia E < 10"
-          ]
+          "valor": "Distancia E < 10"
         },
         {
           "texto": "parar movimiento",
@@ -708,9 +715,7 @@
         {
           "texto": "Enviar mensaje y esperar",
           "nivel": 0,
-          "valores": [
-            "agarrar"
-          ]
+          "valor": "agarrar"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -724,9 +729,7 @@
         {
           "texto": "Enviar mensaje y esperar",
           "nivel": 0,
-          "valores": [
-            "soltar"
-          ]
+          "valor": "soltar"
         },
         {
           "texto": "escribir Hello",
@@ -738,9 +741,7 @@
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "agarrar"
-          ]
+          "valor": "agarrar"
         },
         {
           "texto": "A fijar velocidad al 75 %",
@@ -763,16 +764,12 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "72 · 0.3"
-          ]
+          "valor": "72 · 0.3"
         },
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "soltar"
-          ]
+          "valor": "soltar"
         },
         {
           "texto": "A ir durante 1 rotaciones",
@@ -787,12 +784,18 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "48 · 0.3"
-          ]
+          "valor": "48 · 0.3"
         }
       ],
-      "notas": "Cuatro pilas y tres mensajes. El LISTO tiene que salir con la pinza ya abierta: es la comprobación de que la espera está bien puesta."
+      "notas": "Cuatro pilas y tres mensajes. El LISTO tiene que salir con la pinza ya abierta: es la comprobación de que la espera está bien puesta.",
+      "pasos": [
+        {
+          "texto": "Amplía el programa para que, después de retroceder, la pila de conducción mande soltar esperando y escriba LISTO"
+        },
+        {
+          "texto": "En la pila de la pinza, al recibir soltar, abre el motor C cuatro décimas de vuelta en el otro sentido y toca una nota más grave"
+        }
+      ]
     }
   ]
 }

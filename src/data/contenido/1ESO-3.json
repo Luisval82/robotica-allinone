@@ -69,16 +69,12 @@
       {
         "texto": "Esperar hasta que",
         "nivel": 0,
-        "valores": [
-          "¿Está presionado? F"
-        ]
+        "valor": "¿Está presionado? F"
       },
       {
         "texto": "Tocar nota X segundos",
         "nivel": 0,
-        "valores": [
-          "60 · 0.5"
-        ]
+        "valor": "60 · 0.5"
       },
       {
         "texto": "escribir Hello",
@@ -90,9 +86,7 @@
       {
         "texto": "Esperar hasta que",
         "nivel": 0,
-        "valores": [
-          "¿Está más próximo a? E 15 cm"
-        ]
+        "valor": "¿Está más próximo a? E 15 cm"
       },
       {
         "texto": "encender dibujo durante 2 segundos",
@@ -122,9 +116,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "¿Está presionado? F"
-          ]
+          "valor": "¿Está presionado? F"
         },
         {
           "texto": "encender dibujo durante 2 segundos",
@@ -150,16 +142,12 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "¿Está más próximo a? E 15 cm"
-          ]
+          "valor": "¿Está más próximo a? E 15 cm"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "72 · 0.5"
-          ]
+          "valor": "72 · 0.5"
         }
       ],
       "notas": "Con la mano se prueba en un segundo. Si no salta, casi siempre es que el sensor está mirando al techo.",
@@ -185,9 +173,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "¿Es de color verde? D"
-          ]
+          "valor": "¿Es de color verde? D"
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -220,9 +206,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "¿Está presionado? F"
-          ]
+          "valor": "¿Está presionado? F"
         },
         {
           "texto": "A ir durante 1 rotaciones",
@@ -394,16 +378,12 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "¿Está presionado? F"
-          ]
+          "valor": "¿Está presionado? F"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "67 · 0.5"
-          ]
+          "valor": "67 · 0.5"
         },
         {
           "texto": "escribir Hello",
@@ -450,9 +430,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "¿Es de color rojo? D"
-          ]
+          "valor": "¿Es de color rojo? D"
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -464,9 +442,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "¿Está más próximo a? E 10 cm"
-          ]
+          "valor": "¿Está más próximo a? E 10 cm"
         },
         {
           "texto": "encender dibujo durante 2 segundos",

@@ -75,16 +75,12 @@
       {
         "texto": "Si... entonces... Si no...",
         "nivel": 1,
-        "valores": [
-          "no ¿Está más próximo a? E 15 cm y no ¿Está presionado? F"
-        ]
+        "valor": "no ¿Está más próximo a? E 15 cm y no ¿Está presionado? F"
       },
       {
         "texto": "Si... entonces... Si no...",
         "nivel": 2,
-        "valores": [
-          "Luz reflejada D < 40"
-        ]
+        "valor": "Luz reflejada D < 40"
       },
       {
         "texto": "empezar a mover derecha: 30",
@@ -124,9 +120,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "no ¿Está más próximo a? E 15 cm y no ¿Está presionado? F"
-          ]
+          "valor": "no ¿Está más próximo a? E 15 cm y no ¿Está presionado? F"
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -171,16 +165,12 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Está más próximo a? E 15 cm o ¿Está presionado? F"
-          ]
+          "valor": "¿Está más próximo a? E 15 cm o ¿Está presionado? F"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 2,
-          "valores": [
-            "72 · 0.3"
-          ]
+          "valor": "72 · 0.3"
         }
       ],
       "notas": "Comparado con el ejercicio anterior se ve la diferencia entre «y» y «o» sin explicarla.",
@@ -257,9 +247,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "Luz reflejada D < 40"
-          ]
+          "valor": "Luz reflejada D < 40"
         },
         {
           "texto": "empezar a mover derecha: 30",
@@ -452,16 +440,12 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "no ¿Está más próximo a? E 15 cm y no ¿Está presionado? F"
-          ]
+          "valor": "no ¿Está más próximo a? E 15 cm y no ¿Está presionado? F"
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 2,
-          "valores": [
-            "Luz reflejada D < 40"
-          ]
+          "valor": "Luz reflejada D < 40"
         },
         {
           "texto": "empezar a mover derecha: 30",
@@ -504,9 +488,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "avisos · 0"
-          ]
+          "valor": "avisos · 0"
         },
         {
           "texto": "Bucle infinito",
@@ -515,16 +497,12 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Está más próximo a? E 15 cm o ¿Está presionado? F"
-          ]
+          "valor": "¿Está más próximo a? E 15 cm o ¿Está presionado? F"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 2,
-          "valores": [
-            "avisos · 1"
-          ]
+          "valor": "avisos · 1"
         },
         {
           "texto": "escribir Hello",
@@ -536,16 +514,12 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 2,
-          "valores": [
-            "72 · 0.3"
-          ]
+          "valor": "72 · 0.3"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 2,
-          "valores": [
-            "no ¿Está más próximo a? E 15 cm y no ¿Está presionado? F"
-          ]
+          "valor": "no ¿Está más próximo a? E 15 cm y no ¿Está presionado? F"
         }
       ],
       "notas": "Junta las dos cosas del curso: un contador en una variable y una condición compuesta. La espera del final evita contar en ráfaga.",

@@ -69,51 +69,37 @@
       {
         "texto": "Repetir bucle",
         "nivel": 0,
-        "valores": [
-          "4"
-        ]
+        "valor": "4"
       },
       {
         "texto": "Esperar hasta que",
         "nivel": 1,
-        "valores": [
-          "¿Está más próximo a? E 5 cm"
-        ]
+        "valor": "¿Está más próximo a? E 5 cm"
       },
       {
         "texto": "Añadir elemento a lista",
         "nivel": 1,
-        "valores": [
-          "colores · Luz reflejada D"
-        ]
+        "valor": "colores · Luz reflejada D"
       },
       {
         "texto": "Tocar nota X segundos",
         "nivel": 1,
-        "valores": [
-          "60 · 0.2"
-        ]
+        "valor": "60 · 0.2"
       },
       {
         "texto": "Esperar hasta que",
         "nivel": 1,
-        "valores": [
-          "no ¿Está más próximo a? E 5 cm"
-        ]
+        "valor": "no ¿Está más próximo a? E 5 cm"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "paso · 1"
-        ]
+        "valor": "paso · 1"
       },
       {
         "texto": "Repetir bucle hasta",
         "nivel": 0,
-        "valores": [
-          "paso > Longitud de lista colores"
-        ]
+        "valor": "paso > Longitud de lista colores"
       },
       {
         "texto": "escribir Hello",
@@ -125,9 +111,7 @@
       {
         "texto": "Cambiar variable por",
         "nivel": 1,
-        "valores": [
-          "paso · 1"
-        ]
+        "valor": "paso · 1"
       }
     ]
   },
@@ -145,23 +129,17 @@
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "datos · 10"
-          ]
+          "valor": "datos · 10"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "datos · 20"
-          ]
+          "valor": "datos · 20"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "datos · 30"
-          ]
+          "valor": "datos · 30"
         },
         {
           "texto": "escribir Hello",
@@ -194,23 +172,17 @@
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "datos · 10"
-          ]
+          "valor": "datos · 10"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "datos · 20"
-          ]
+          "valor": "datos · 20"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "datos · 30"
-          ]
+          "valor": "datos · 30"
         },
         {
           "texto": "escribir Hello",
@@ -250,37 +222,27 @@
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "datos · 10"
-          ]
+          "valor": "datos · 10"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "datos · 20"
-          ]
+          "valor": "datos · 20"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "datos · 30"
-          ]
+          "valor": "datos · 30"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso · 1"
         },
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "paso > Longitud de lista datos"
-          ]
+          "valor": "paso > Longitud de lista datos"
         },
         {
           "texto": "escribir Hello",
@@ -292,16 +254,12 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso · 1"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         }
       ],
       "notas": "El recorrido con variable contador es el patrón que se repite en todas las listas. Si olvidan subir paso, el bucle no acaba.",
@@ -330,30 +288,22 @@
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "datos · 10"
-          ]
+          "valor": "datos · 10"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "datos · 20"
-          ]
+          "valor": "datos · 20"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 0,
-          "valores": [
-            "datos · 30"
-          ]
+          "valor": "datos · 30"
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 0,
-          "valores": [
-            "¿datos contiene 20?"
-          ]
+          "valor": "¿datos contiene 20?"
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -535,51 +485,37 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "4"
-          ]
+          "valor": "4"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "¿Está más próximo a? E 5 cm"
-          ]
+          "valor": "¿Está más próximo a? E 5 cm"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 1,
-          "valores": [
-            "colores · Luz reflejada D"
-          ]
+          "valor": "colores · Luz reflejada D"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 1,
-          "valores": [
-            "60 · 0.2"
-          ]
+          "valor": "60 · 0.2"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "no ¿Está más próximo a? E 5 cm"
-          ]
+          "valor": "no ¿Está más próximo a? E 5 cm"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso · 1"
         },
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "paso > Longitud de lista colores"
-          ]
+          "valor": "paso > Longitud de lista colores"
         },
         {
           "texto": "escribir Hello",
@@ -591,9 +527,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso · 1"
         }
       ],
       "notas": "Dos bucles seguidos: uno que llena y otro que recorre. Es el programa más largo de la evaluación y el que mejor enseña para qué sirve una lista.",
@@ -621,37 +555,27 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "3"
-          ]
+          "valor": "3"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "¿Está más próximo a? E 5 cm"
-          ]
+          "valor": "¿Está más próximo a? E 5 cm"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 1,
-          "valores": [
-            "clave · Luz reflejada D"
-          ]
+          "valor": "clave · Luz reflejada D"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "no ¿Está más próximo a? E 5 cm"
-          ]
+          "valor": "no ¿Está más próximo a? E 5 cm"
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 0,
-          "valores": [
-            "¿clave contiene un valor < 20?"
-          ]
+          "valor": "¿clave contiene un valor < 20?"
         },
         {
           "texto": "escribir Hello",

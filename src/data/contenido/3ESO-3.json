@@ -61,9 +61,7 @@
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "girar (grados)"
-        ]
+        "valor": "girar (grados)"
       },
       {
         "texto": "Fijar el ángulo de guiñada del Hub a 0",
@@ -79,16 +77,12 @@
       {
         "texto": "Repetir bucle hasta",
         "nivel": 1,
-        "valores": [
-          "ángulo de guiñada > grados"
-        ]
+        "valor": "ángulo de guiñada > grados"
       },
       {
         "texto": "Esperar X segundos",
         "nivel": 2,
-        "valores": [
-          "0.01"
-        ]
+        "valor": "0.01"
       },
       {
         "texto": "parar movimiento",
@@ -97,9 +91,7 @@
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "avanzar baldosas (baldosas)"
-        ]
+        "valor": "avanzar baldosas (baldosas)"
       },
       {
         "texto": "mover ↑ durante 10 rotaciones",
@@ -124,9 +116,7 @@
       {
         "texto": "Fijar motores de movimiento para que frenen al parar",
         "nivel": 0,
-        "valores": [
-          "frenar"
-        ]
+        "valor": "frenar"
       },
       {
         "texto": "fijar 1 rotación del motor en 17.5 cm recorridos",
@@ -146,23 +136,17 @@
       {
         "texto": "Repetir bucle",
         "nivel": 0,
-        "valores": [
-          "4"
-        ]
+        "valor": "4"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "avanzar baldosas (1)"
-        ]
+        "valor": "avanzar baldosas (1)"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "girar (90)"
-        ]
+        "valor": "girar (90)"
       }
     ]
   },
@@ -176,9 +160,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avanzar baldosas (baldosas)"
-          ]
+          "valor": "avanzar baldosas (baldosas)"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -211,23 +193,17 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avanzar baldosas (0.5)"
-          ]
+          "valor": "avanzar baldosas (0.5)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avanzar baldosas (1)"
-          ]
+          "valor": "avanzar baldosas (1)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avanzar baldosas (0.25)"
-          ]
+          "valor": "avanzar baldosas (0.25)"
         }
       ],
       "notas": "Una definición y tres usos. La vuelta de rueda hay que fijarla en el programa principal, no dentro del bloque.",
@@ -251,7 +227,15 @@
             "marca": "avanzar baldosas (0,25)"
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Crea un bloque propio llamado avanzar baldosas con un hueco que mueva el robot ese número de baldosas, multiplicando por 40 dentro del bloque"
+        },
+        {
+          "texto": "Úsalo con media baldosa, con una y con un cuarto"
+        }
+      ]
     },
     {
       "practica": 2,
@@ -262,9 +246,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "girar (grados)"
-          ]
+          "valor": "girar (grados)"
         },
         {
           "texto": "Fijar el ángulo de guiñada del Hub a 0",
@@ -280,16 +262,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 1,
-          "valores": [
-            "ángulo de guiñada > grados"
-          ]
+          "valor": "ángulo de guiñada > grados"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 2,
-          "valores": [
-            "0.01"
-          ]
+          "valor": "0.01"
         },
         {
           "texto": "parar movimiento",
@@ -316,16 +294,12 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "girar (90)"
-          ]
+          "valor": "girar (90)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "girar (180)"
-          ]
+          "valor": "girar (180)"
         }
       ],
       "notas": "Es el giro de 2º encerrado con nombre. A partir de aquí, girar vuelve a ser una línea.",
@@ -344,7 +318,27 @@
             "marca": "girar (180)"
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Alinea el robot con una junta del suelo"
+        },
+        {
+          "texto": "Crea un bloque llamado girar con un hueco de grados que haga esto",
+          "hijos": [
+            "Pon el ángulo de guiñada a cero",
+            "Empieza a girar sobre el sitio",
+            "Repite hasta pasar de esos grados",
+            "Para el movimiento"
+          ]
+        },
+        {
+          "texto": "Llámalo con 90 grados y mira si queda sobre la junta perpendicular"
+        },
+        {
+          "texto": "Llámalo después con 180"
+        }
+      ]
     },
     {
       "practica": 3,
@@ -355,9 +349,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "media vuelta (grados)"
-          ]
+          "valor": "media vuelta (grados)"
         },
         {
           "texto": "Fijar el ángulo de guiñada del Hub a 0",
@@ -373,16 +365,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 1,
-          "valores": [
-            "ángulo de guiñada > grados ÷ 2"
-          ]
+          "valor": "ángulo de guiñada > grados ÷ 2"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 2,
-          "valores": [
-            "0.01"
-          ]
+          "valor": "0.01"
         },
         {
           "texto": "parar movimiento",
@@ -402,12 +390,18 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "media vuelta (180)"
-          ]
+          "valor": "media vuelta (180)"
         }
       ],
-      "notas": "Con 180 gira 90. Es raro al principio y por eso enseña: el hueco es un número con el que se puede operar."
+      "notas": "Con 180 gira 90. Es raro al principio y por eso enseña: el hueco es un número con el que se puede operar.",
+      "pasos": [
+        {
+          "texto": "Crea un bloque llamado media vuelta con un hueco de grados que gire la mitad de esos grados, usando la división dentro de la definición"
+        },
+        {
+          "texto": "Pruébalo con 180"
+        }
+      ]
     },
     {
       "practica": 4,
@@ -418,23 +412,17 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "esquina"
-          ]
+          "valor": "esquina"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "avanzar baldosas (1)"
-          ]
+          "valor": "avanzar baldosas (1)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "girar (90)"
-          ]
+          "valor": "girar (90)"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -450,30 +438,22 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "esquina"
-          ]
+          "valor": "esquina"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "esquina"
-          ]
+          "valor": "esquina"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "esquina"
-          ]
+          "valor": "esquina"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "esquina"
-          ]
+          "valor": "esquina"
         }
       ],
       "notas": "Aquí se ve la idea de construir hacia arriba: herramientas que usan herramientas.",
@@ -515,7 +495,15 @@
             "grados": 90
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Crea un bloque llamado esquina sin huecos que llame a avanzar baldosas con 1 y a girar con 90"
+        },
+        {
+          "texto": "Ponlo en una cruceta y úsalo cuatro veces seguidas: tiene que recorrer el borde de una baldosa y volver a la cruceta"
+        }
+      ]
     }
   ],
   "construccion": {
@@ -544,6 +532,23 @@
       {
         "titulo": "El circuito",
         "texto": "Marca con cinta un cuadrado de 40 centímetros de lado en el suelo y señala la esquina de salida con una marca. Ahí se ve si el robot cierra el recorrido o no."
+      }
+    ],
+    "materiales": [
+      {
+        "pieza": "distancia"
+      },
+      {
+        "pieza": "viga",
+        "cantidad": 6
+      },
+      {
+        "pieza": "buje",
+        "cantidad": 2
+      },
+      {
+        "pieza": "pasador",
+        "cantidad": 10
       }
     ]
   },
@@ -645,9 +650,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "girar (grados)"
-          ]
+          "valor": "girar (grados)"
         },
         {
           "texto": "Fijar el ángulo de guiñada del Hub a 0",
@@ -663,16 +666,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 1,
-          "valores": [
-            "ángulo de guiñada > grados"
-          ]
+          "valor": "ángulo de guiñada > grados"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 2,
-          "valores": [
-            "0.01"
-          ]
+          "valor": "0.01"
         },
         {
           "texto": "parar movimiento",
@@ -681,9 +680,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avanzar baldosas (baldosas)"
-          ]
+          "valor": "avanzar baldosas (baldosas)"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -708,9 +705,7 @@
         {
           "texto": "Fijar motores de movimiento para que frenen al parar",
           "nivel": 0,
-          "valores": [
-            "frenar"
-          ]
+          "valor": "frenar"
         },
         {
           "texto": "fijar 1 rotación del motor en 17.5 cm recorridos",
@@ -730,23 +725,17 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "4"
-          ]
+          "valor": "4"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "avanzar baldosas (1)"
-          ]
+          "valor": "avanzar baldosas (1)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "girar (90)"
-          ]
+          "valor": "girar (90)"
         }
       ],
       "notas": "Tres pilas: dos definiciones y el programa. El cuadrado tiene que cerrar sobre la marca de salida.",
@@ -788,7 +777,18 @@
             "grados": 90
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Crea el bloque girar con hueco de grados y el bloque avanzar baldosas"
+        },
+        {
+          "texto": "Pon el robot en una cruceta del suelo y, en el programa principal, prepara la base con la vuelta de rueda y el frenado, y repite cuatro veces llamar a avanzar baldosas con 1 y a girar con 90"
+        },
+        {
+          "texto": "Tiene que cerrar sobre la cruceta de salida"
+        }
+      ]
     },
     {
       "titulo": "El triángulo con una esquina propia",
@@ -797,9 +797,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "girar (grados)"
-          ]
+          "valor": "girar (grados)"
         },
         {
           "texto": "Fijar el ángulo de guiñada del Hub a 0",
@@ -815,16 +813,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 1,
-          "valores": [
-            "ángulo de guiñada > grados"
-          ]
+          "valor": "ángulo de guiñada > grados"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 2,
-          "valores": [
-            "0.01"
-          ]
+          "valor": "0.01"
         },
         {
           "texto": "parar movimiento",
@@ -833,9 +827,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avanzar baldosas (baldosas)"
-          ]
+          "valor": "avanzar baldosas (baldosas)"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -849,23 +841,17 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "tramo (lado)"
-          ]
+          "valor": "tramo (lado)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "avanzar baldosas (lado)"
-          ]
+          "valor": "avanzar baldosas (lado)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "girar (120)"
-          ]
+          "valor": "girar (120)"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -896,16 +882,12 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "3"
-          ]
+          "valor": "3"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "tramo (50)"
-          ]
+          "valor": "tramo (50)"
         },
         {
           "texto": "escribir Hello",
@@ -946,7 +928,15 @@
             "grados": 120
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Añade un bloque llamado tramo con un hueco de lado que llame a avanzar baldosas con ese lado y a girar con 120"
+        },
+        {
+          "texto": "Repite en el programa principal tres veces llamar a tramo con 2 y escribe FIN al terminar: el triángulo cierra, aunque sus lados ya no sigan las juntas"
+        }
+      ]
     }
   ]
 }

@@ -79,9 +79,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "fase · 0"
-        ]
+        "valor": "fase · 0"
       },
       {
         "texto": "Bucle infinito",
@@ -90,9 +88,7 @@
       {
         "texto": "Si... entonces... Si no...",
         "nivel": 1,
-        "valores": [
-          "fase = 1"
-        ]
+        "valor": "fase = 1"
       },
       {
         "texto": "empezar a mover a ↑",
@@ -116,37 +112,27 @@
       {
         "texto": "Si... entonces...",
         "nivel": 1,
-        "valores": [
-          "¿Está presionado? F"
-        ]
+        "valor": "¿Está presionado? F"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 2,
-        "valores": [
-          "fase · 1"
-        ]
+        "valor": "fase · 1"
       },
       {
         "texto": "Esperar hasta que",
         "nivel": 2,
-        "valores": [
-          "Presión F < 10"
-        ]
+        "valor": "Presión F < 10"
       },
       {
         "texto": "Cuando está más próximo a",
         "nivel": 0,
-        "valores": [
-          "15 cm"
-        ]
+        "valor": "15 cm"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "fase · 2"
-        ]
+        "valor": "fase · 2"
       },
       {
         "texto": "A ir durante 1 rotaciones",
@@ -169,9 +155,7 @@
       {
         "texto": "Si... entonces... Si no...",
         "nivel": 1,
-        "valores": [
-          "fase = 1"
-        ]
+        "valor": "fase = 1"
       },
       {
         "texto": "encender dibujo",
@@ -203,9 +187,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 0"
-          ]
+          "valor": "fase · 0"
         },
         {
           "texto": "Bucle infinito",
@@ -214,9 +196,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "fase = 1"
-          ]
+          "valor": "fase = 1"
         },
         {
           "texto": "encender dibujo",
@@ -239,19 +219,24 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "Presión F > 30"
-          ]
+          "valor": "Presión F > 30"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 1"
-          ]
+          "valor": "fase · 1"
         }
       ],
-      "notas": "El dibujo cambia al pulsar. Es la demostración más clara de que una variable la ven todas las pilas."
+      "notas": "El dibujo cambia al pulsar. Es la demostración más clara de que una variable la ven todas las pilas.",
+      "pasos": [
+        {
+          "texto": "Pon la fase a 0 y haz dos pilas",
+          "hijos": [
+            "En una, repite sin parar enseñar la flecha si la fase es 1 y el cuadrado si no",
+            "En la otra, espera a que se apriete el sensor de fuerza y pon la fase a 1"
+          ]
+        }
+      ]
     },
     {
       "practica": 2,
@@ -273,9 +258,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 0"
-          ]
+          "valor": "fase · 0"
         },
         {
           "texto": "Bucle infinito",
@@ -284,9 +267,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "fase = 1"
-          ]
+          "valor": "fase = 1"
         },
         {
           "texto": "empezar a mover a ↑",
@@ -306,19 +287,24 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "Presión F > 30"
-          ]
+          "valor": "Presión F > 30"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 1"
-          ]
+          "valor": "fase · 1"
         }
       ],
-      "notas": "Ahora sí se queda parado: nadie manda avanzar mientras la fase no sea la suya."
+      "notas": "Ahora sí se queda parado: nadie manda avanzar mientras la fase no sea la suya.",
+      "pasos": [
+        {
+          "texto": "Añade una pila que repita sin parar comprobar la fase",
+          "hijos": [
+            "Si vale 1, arranca el movimiento",
+            "Si no, para el movimiento"
+          ]
+        }
+      ]
     },
     {
       "practica": 3,
@@ -340,9 +326,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 0"
-          ]
+          "valor": "fase · 0"
         },
         {
           "texto": "Bucle infinito",
@@ -351,9 +335,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "fase = 1"
-          ]
+          "valor": "fase = 1"
         },
         {
           "texto": "empezar a mover a ↑",
@@ -373,33 +355,33 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "Presión F > 30"
-          ]
+          "valor": "Presión F > 30"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 1"
-          ]
+          "valor": "fase · 1"
         },
         {
           "texto": "Cuando está más próximo a",
           "nivel": 0,
-          "valores": [
-            "15 cm"
-          ]
+          "valor": "15 cm"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 2"
-          ]
+          "valor": "fase · 2"
         }
       ],
-      "notas": "Aquí se cierra el problema que quedó abierto en la unidad 4. Vale la pena decirlo en voz alta."
+      "notas": "Aquí se cierra el problema que quedó abierto en la unidad 4. Vale la pena decirlo en voz alta.",
+      "pasos": [
+        {
+          "texto": "Añade una pila con el sombrero de proximidad"
+        },
+        {
+          "texto": "Haz que, al ver algo a menos de 15 centímetros, ponga la fase a 2 en lugar de parar los motores"
+        }
+      ]
     },
     {
       "practica": 4,
@@ -414,30 +396,22 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "fase = 1"
-          ]
+          "valor": "fase = 1"
         },
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "no fase = 1"
-          ]
+          "valor": "no fase = 1"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 1,
-          "valores": [
-            "60 · 0.2"
-          ]
+          "valor": "60 · 0.2"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         },
         {
           "texto": "escribir Hello",
@@ -447,7 +421,19 @@
           ]
         }
       ],
-      "notas": "Un bucle que dura exactamente lo que dura el estado. Es la forma limpia de encadenar fases."
+      "notas": "Un bucle que dura exactamente lo que dura el estado. Es la forma limpia de encadenar fases.",
+      "pasos": [
+        {
+          "texto": "Haz una pila que, mientras la fase valga 1, repita dos cosas",
+          "hijos": [
+            "Toca una nota",
+            "Espera un segundo"
+          ]
+        },
+        {
+          "texto": "Escribe FIN al terminar"
+        }
+      ]
     }
   ],
   "construccion": {
@@ -476,6 +462,32 @@
       {
         "titulo": "La comprobación de fases",
         "texto": "Antes de montar la pista, enciende el programa y pulsa el mando con el robot en la mano: la pantalla tiene que cambiar de dibujo. Si no cambia, la fase no se está escribiendo."
+      }
+    ],
+    "materiales": [
+      {
+        "pieza": "motor-grande"
+      },
+      {
+        "pieza": "distancia"
+      },
+      {
+        "pieza": "fuerza"
+      },
+      {
+        "pieza": "marco",
+        "cantidad": 2
+      },
+      {
+        "pieza": "viga",
+        "cantidad": 6
+      },
+      {
+        "pieza": "eje",
+        "cantidad": 1
+      },
+      {
+        "pieza": "pasador"
       }
     ]
   },
@@ -595,9 +607,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 0"
-          ]
+          "valor": "fase · 0"
         },
         {
           "texto": "Bucle infinito",
@@ -606,9 +616,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "fase = 1"
-          ]
+          "valor": "fase = 1"
         },
         {
           "texto": "empezar a mover a ↑",
@@ -632,37 +640,27 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Está presionado? F"
-          ]
+          "valor": "¿Está presionado? F"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "fase · 1"
-          ]
+          "valor": "fase · 1"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 2,
-          "valores": [
-            "Presión F < 10"
-          ]
+          "valor": "Presión F < 10"
         },
         {
           "texto": "Cuando está más próximo a",
           "nivel": 0,
-          "valores": [
-            "15 cm"
-          ]
+          "valor": "15 cm"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 2"
-          ]
+          "valor": "fase · 2"
         },
         {
           "texto": "A ir durante 1 rotaciones",
@@ -675,7 +673,24 @@
           ]
         }
       ],
-      "notas": "Tres pilas y una sola variable mandando. Ninguna pila toca los motores de otra: esa es la corrección de fondo."
+      "notas": "Tres pilas y una sola variable mandando. Ninguna pila toca los motores de otra: esa es la corrección de fondo.",
+      "pasos": [
+        {
+          "texto": "Pon la fase a 0"
+        },
+        {
+          "texto": "Haz tres pilas"
+        },
+        {
+          "texto": "La primera repite sin parar arrancar el movimiento si la fase es 1 y pararlo si no"
+        },
+        {
+          "texto": "La segunda repite sin parar comprobar el sensor de fuerza, poner la fase a 1 y esperar a que se suelte"
+        },
+        {
+          "texto": "La tercera, al ver algo a menos de 15 centímetros, pone la fase a 2 y baja la barrera con el motor C"
+        }
+      ]
     },
     {
       "titulo": "El panel de fases",
@@ -695,9 +710,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 0"
-          ]
+          "valor": "fase · 0"
         },
         {
           "texto": "Bucle infinito",
@@ -706,9 +719,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "fase = 1"
-          ]
+          "valor": "fase = 1"
         },
         {
           "texto": "empezar a mover a ↑",
@@ -732,37 +743,27 @@
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "¿Está presionado? F"
-          ]
+          "valor": "¿Está presionado? F"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "fase · 1"
-          ]
+          "valor": "fase · 1"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 2,
-          "valores": [
-            "Presión F < 10"
-          ]
+          "valor": "Presión F < 10"
         },
         {
           "texto": "Cuando está más próximo a",
           "nivel": 0,
-          "valores": [
-            "15 cm"
-          ]
+          "valor": "15 cm"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "fase · 2"
-          ]
+          "valor": "fase · 2"
         },
         {
           "texto": "A ir durante 1 rotaciones",
@@ -777,9 +778,7 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "48 · 0.4"
-          ]
+          "valor": "48 · 0.4"
         },
         {
           "texto": "escribir Hello",
@@ -799,9 +798,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "fase = 1"
-          ]
+          "valor": "fase = 1"
         },
         {
           "texto": "encender dibujo",
@@ -813,9 +810,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 2,
-          "valores": [
-            "fase = 2"
-          ]
+          "valor": "fase = 2"
         },
         {
           "texto": "encender dibujo",
@@ -832,7 +827,15 @@
           ]
         }
       ],
-      "notas": "Cuatro pilas. El panel es puro apoyo visual, pero es lo que les permite depurar solos el resto del curso."
+      "notas": "Cuatro pilas. El panel es puro apoyo visual, pero es lo que les permite depurar solos el resto del curso.",
+      "pasos": [
+        {
+          "texto": "Añade una cuarta pila que repita sin parar enseñar un dibujo según la fase: la flecha arriba si vale 1, la cruz si vale 2 y el cuadrado si no"
+        },
+        {
+          "texto": "Añade además que al entrar en la fase 2 se toque una nota y aparezca el texto FIN"
+        }
+      ]
     }
   ]
 }

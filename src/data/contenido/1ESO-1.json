@@ -100,9 +100,7 @@
       {
         "texto": "Tocar nota X segundos",
         "nivel": 0,
-        "valores": [
-          "60 · 0.5"
-        ]
+        "valor": "60 · 0.5"
       },
       {
         "texto": "apagar píxeles",
@@ -202,9 +200,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "2"
-          ]
+          "valor": "2"
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -216,9 +212,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -257,23 +251,17 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "60 · 0.5"
-          ]
+          "valor": "60 · 0.5"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "64 · 0.5"
-          ]
+          "valor": "64 · 0.5"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "67 · 0.5"
-          ]
+          "valor": "67 · 0.5"
         },
         {
           "texto": "encender dibujo durante 2 segundos",
@@ -450,9 +438,7 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "60 · 0.5"
-          ]
+          "valor": "60 · 0.5"
         },
         {
           "texto": "apagar píxeles",
@@ -486,9 +472,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -500,9 +484,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -514,16 +496,12 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "72 · 1"
-          ]
+          "valor": "72 · 1"
         }
       ],
       "notas": "Lo que se mira es que haya una espera entre cada color: son tres colores y tres esperas."
