@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BlockChip, ProgramBlocks } from "@/components/brand/ProgramBlocks";
+import { BotonModeloLego } from "@/components/piezas/BotonModeloLego";
 import { ProgramaBloques } from "@/components/piezas/ProgramaBloques";
 import { sePuedeDibujarConLego } from "@/components/piezas/sePuedeDibujar";
 import { CourseTabs } from "@/components/profesor/CourseTabs";
@@ -325,6 +326,9 @@ export default async function PrepararClasesPage({
             titulo="Teoría · el montaje"
             pie="Lo que hay que sacar de las cajas y en qué orden se monta"
           >
+            <div className="mb-5 grid">
+              <BotonModeloLego curso={curso} unidad={numero} />
+            </div>
             <PiezasNecesarias
               materiales={contenido.construccion.materiales ?? []}
               descripcion={contenido.construccion.piezas}
