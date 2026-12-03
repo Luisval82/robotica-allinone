@@ -24,6 +24,8 @@ import {
   type BloqueDelTaller,
   type NodoTaller,
 } from "@/lib/taller";
+import { MesaBloquesLego } from "@/components/unidad/MesaBloquesLego";
+import { USAR_BLOQUES_LEGO } from "@/lib/bloques-lego";
 import type { ProgramRow } from "@/lib/types";
 
 /** Lo que usamos de un espacio de trabajo de Blockly. */
@@ -51,7 +53,7 @@ interface Conexion {
   connect(otra: Conexion | null): void;
 }
 
-export function EditorBloques({
+function EditorBloquesAnterior({
   bloques,
   filas,
   onChange,
@@ -348,4 +350,33 @@ function montar(mesa: MesaDeTrabajo, arbol: NodoTaller[]): void {
     }
     conexion = bloque.nextConnection;
   }
+}
+
+/**
+ * La mesa de bloques del alumno.
+ *
+ * Mismo nombre, mismos datos y mismas filas de salida que siempre: quien la
+ * usa —las prácticas, el taller y las vistas del profesor— no se entera de
+ * cuál de las dos está debajo. El interruptor está en src/lib/bloques-lego.ts
+ * y a false vuelve la de antes, intacta.
+ */
+export function EditorBloques(props: PropsDeLaMesa) {
+  return USAR_BLOQUES_LEGO ? (
+    <MesaBloquesLego {...props} />
+  ) : (
+    <EditorBloquesAnterior {...props} />
+  );
+}
+
+/** Lo que recibe la mesa, sea cual sea la de debajo. */
+interface PropsDeLaMesa {
+  /** Los bloques que se ofrecen en el cajón, por su nombre del catálogo. */
+  bloques: string[];
+  /** El programa con el que se abre la mesa. */
+  filas: ProgramRow[];
+  /** Se avisa con el programa montado cada vez que cambia algo. */
+  onChange?: (filas: ProgramRow[]) => void;
+  soloLectura?: boolean;
+  alto?: number;
+  etiqueta: string;
 }

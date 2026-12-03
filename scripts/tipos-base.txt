@@ -342,6 +342,9 @@ src/components/unidad/HubPorts.tsx: error TS2875: This JSX tag requires the modu
 src/components/unidad/HubPorts.tsx: error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
 src/components/unidad/IpadWorkflowBanner.tsx: error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
 src/components/unidad/IpadWorkflowBanner.tsx: error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/unidad/MesaBloquesLego.tsx: error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/unidad/MesaBloquesLego.tsx: error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/components/unidad/MesaBloquesLego.tsx: error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
 src/components/unidad/MesaSegura.tsx: error TS2307: Cannot find module 'react' or its corresponding type declarations.
 src/components/unidad/MesaSegura.tsx: error TS2339: Property 'props' does not exist on type 'MesaSegura'.
 src/components/unidad/MesaSegura.tsx: error TS2339: Property 'state' does not exist on type 'MesaSegura'.

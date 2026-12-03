@@ -31,16 +31,16 @@ export function BotonModeloLego({ curso, unidad }: { curso: Course; unidad: numb
   const modelo = modeloDeUnidad(curso, unidad);
   if (!modelo) return null;
 
-  // Mismo botón que el «Abrir LEGO® Education» de la cabecera: mismo color,
-  // mismo radio, misma tipografía y el mismo alto de 3rem. Lo único distinto
-  // es min-h en vez de alto fijo, porque aquí la etiqueta lleva el nombre del
-  // modelo y en un móvil «Advanced Driving Base Parts» no cabe en una línea.
+  // El mismo botón que el «Abrir LEGO® Education» de la cabecera del alumno,
+  // con sus clases exactas. self-start es lo único añadido, y no es estilo:
+  // sin él, dentro de la rejilla de la sección el botón se estiraría a lo
+  // ancho. El alto es fijo, como el de la cabecera.
   return (
     <a
       href={modelo.url}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex min-h-12 items-center gap-2 self-start rounded-2xl bg-ink-900 px-5 py-2.5 font-display text-base font-semibold tracking-wide text-white transition hover:bg-ink-700"
+      className="inline-flex h-12 items-center gap-2 self-start rounded-2xl bg-ink-900 px-5 font-display text-base font-semibold tracking-wide text-white transition hover:bg-ink-700"
     >
       Instrucciones oficiales de LEGO: {modelo.nombre}
       <ExternalLinkIcon className="size-4 shrink-0" />

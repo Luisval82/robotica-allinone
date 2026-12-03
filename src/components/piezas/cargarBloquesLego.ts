@@ -18,7 +18,27 @@ export interface VisorBloquesApi {
   destroy(elemento: Element): void;
 }
 
+/** Una mesa ya abierta. */
+export interface MesaViva {
+  getFilas(): unknown;
+  setFilas(filas: unknown): void;
+  destroy(): void;
+}
+
 export interface MesaBloquesApi {
+  crear(
+    elemento: Element,
+    opciones: {
+      bloques: string[];
+      filas: unknown;
+      onChange?: (filas: unknown) => void;
+      soloLectura?: boolean;
+      alto?: number;
+      etiqueta?: string;
+      lang?: string;
+      sinMarco?: boolean;
+    },
+  ): MesaViva;
   comprobar(filas: unknown): { igual: boolean; antes: unknown; despues: unknown };
 }
 
