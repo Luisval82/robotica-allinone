@@ -75,6 +75,10 @@
         "valor": "decision = 1"
       },
       {
+        "texto": "Si no",
+        "nivel": 1
+      },
+      {
         "texto": "Fijar variable a",
         "nivel": 2,
         "valor": "decision = 2"
@@ -95,6 +99,10 @@
         "valores": [
           "derecha: 30"
         ]
+      },
+      {
+        "texto": "Si no",
+        "nivel": 1
       },
       {
         "texto": "empezar a mover derecha: 30",
@@ -195,6 +203,10 @@
           "valor": "decision = 1"
         },
         {
+          "texto": "Si no",
+          "nivel": 1
+        },
+        {
           "texto": "Fijar variable a",
           "nivel": 2,
           "valor": "decision = 2"
@@ -255,6 +267,10 @@
           "valor": "decision = 0"
         },
         {
+          "texto": "Si no",
+          "nivel": 1
+        },
+        {
           "texto": "Si... entonces... Si no...",
           "nivel": 2,
           "valor": "Luz reflejada D < umbral"
@@ -263,6 +279,10 @@
           "texto": "Fijar variable a",
           "nivel": 3,
           "valor": "decision = 1"
+        },
+        {
+          "texto": "Si no",
+          "nivel": 2
         },
         {
           "texto": "Fijar variable a",
@@ -323,6 +343,10 @@
           "valores": [
             "derecha: 30"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "empezar a mover derecha: 30",
@@ -534,6 +558,10 @@
           "valor": "decision = 1"
         },
         {
+          "texto": "Si no",
+          "nivel": 1
+        },
+        {
           "texto": "Fijar variable a",
           "nivel": 2,
           "valor": "decision = 2"
@@ -554,6 +582,10 @@
           "valores": [
             "derecha: 30"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "empezar a mover derecha: 30",
@@ -628,6 +660,10 @@
           "valor": "decision = 0"
         },
         {
+          "texto": "Si no",
+          "nivel": 1
+        },
+        {
           "texto": "Si... entonces... Si no...",
           "nivel": 2,
           "valor": "Luz reflejada D < umbral"
@@ -636,6 +672,10 @@
           "texto": "Fijar variable a",
           "nivel": 3,
           "valor": "decision = 1"
+        },
+        {
+          "texto": "Si no",
+          "nivel": 2
         },
         {
           "texto": "Fijar variable a",
@@ -657,6 +697,10 @@
           "nivel": 2
         },
         {
+          "texto": "Si no",
+          "nivel": 1
+        },
+        {
           "texto": "Si... entonces... Si no...",
           "nivel": 2,
           "valor": "decision = 1"
@@ -667,6 +711,10 @@
           "valores": [
             "derecha: 30"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 2
         },
         {
           "texto": "empezar a mover derecha: 30",

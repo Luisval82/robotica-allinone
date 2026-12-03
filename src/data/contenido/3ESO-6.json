@@ -98,6 +98,10 @@
         ]
       },
       {
+        "texto": "Si no",
+        "nivel": 1
+      },
+      {
         "texto": "parar movimiento",
         "nivel": 2
       },
@@ -165,6 +169,10 @@
         ]
       },
       {
+        "texto": "Si no",
+        "nivel": 1
+      },
+      {
         "texto": "encender dibujo",
         "nivel": 2,
         "valores": [
@@ -204,6 +212,10 @@
           "valores": [
             "flecha arriba"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "encender dibujo",
@@ -277,6 +289,10 @@
           ]
         },
         {
+          "texto": "Si no",
+          "nivel": 1
+        },
+        {
           "texto": "parar movimiento",
           "nivel": 2
         },
@@ -343,6 +359,10 @@
           "valores": [
             "↑"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "parar movimiento",
@@ -626,6 +646,10 @@
           ]
         },
         {
+          "texto": "Si no",
+          "nivel": 1
+        },
+        {
           "texto": "parar movimiento",
           "nivel": 2
         },
@@ -729,6 +753,10 @@
           ]
         },
         {
+          "texto": "Si no",
+          "nivel": 1
+        },
+        {
           "texto": "parar movimiento",
           "nivel": 2
         },
@@ -808,6 +836,10 @@
           ]
         },
         {
+          "texto": "Si no",
+          "nivel": 1
+        },
+        {
           "texto": "Si... entonces... Si no...",
           "nivel": 2,
           "valor": "fase = 2"
@@ -818,6 +850,10 @@
           "valores": [
             "cruz"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 2
         },
         {
           "texto": "encender dibujo",

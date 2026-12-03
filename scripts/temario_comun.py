@@ -77,6 +77,9 @@ CONTENEDORES = {
     # Definir un bloque propio también abre una boca: lo que va debajo, con
     # sangría, es el cuerpo del bloque.
     "Mis bloques: Crear un bloque con entradas",
+    # La segunda boca del condicional: lo que va debajo de «Si no», con
+    # sangría, es la segunda rama.
+    "Si no",
 }
 # Los sombreros empiezan una pila nueva: siempre van a nivel 0.
 SOMBREROS = {t for t, x in CATALOGO.items() if x["forma"] == "inicio"}
@@ -90,6 +93,49 @@ def huecos_de(texto):
     if not partes:
         return 1
     return len([p for p in partes if p["t"] in ("menu", "hueco", "color")])
+
+
+def parte_las_ramas(filas):
+    """Mete la fila «Si no» donde se separan las dos ramas de un condicional.
+
+    «Si... entonces... Si no...» tiene DOS bocas, y hasta ahora el temario no
+    decía dónde acaba la primera: los bloques de las dos ramas iban seguidos,
+    con la misma sangría. Sin esa marca, quien lo dibuje los mete todos en la
+    primera rama y deja la segunda vacía, que es lo que hacía el visor de
+    LEGO; y en la plataforma el alumno veía los dos caminos seguidos sin saber
+    dónde empezaba el segundo.
+
+    El corte va por la mitad de los hijos DIRECTOS. Se comprobaron los 39
+    usos del temario uno a uno y en todos son dos ramas simétricas: escribir
+    SI y girar a un lado / escribir NO y girar al otro, rojo / blanco,
+    decision = 1 / decision = 2. Con un número impar de hijos, el de más va
+    a la segunda rama (el único caso, 2ESO-7, es ERROR+rojo / PASA+verde+giro).
+
+    La fila «Si no» va al nivel del propio condicional, no al de los hijos:
+    al nivel de los hijos el visor la lee como un bloque más dentro de la
+    primera rama.
+    """
+    i = 0
+    while i < len(filas):
+        if filas[i]["texto"] != "Si... entonces... Si no...":
+            i += 1
+            continue
+        nivel = filas[i]["nivel"]
+        # Los hijos directos, cada uno con el subárbol que arrastra.
+        hijos = []
+        j = i + 1
+        while j < len(filas) and filas[j]["nivel"] > nivel:
+            if filas[j]["nivel"] == nivel + 1:
+                hijos.append(j)
+            j += 1
+        fin = j
+        if len(hijos) >= 2 and not any(
+            f["texto"] == "Si no" and f["nivel"] == nivel for f in filas[i + 1 : fin]
+        ):
+            corte = hijos[len(hijos) // 2]
+            filas.insert(corte, {"texto": "Si no", "nivel": nivel})
+        i += 1
+    return filas
 
 
 def revisa_programa(donde, filas, permitidos):
@@ -255,16 +301,19 @@ def main(curso, UNIDADES, VIDEOS, en_el_suelo=frozenset(), recorridos=None):
             if texto not in unidad["explicaciones"]:
                 fallos.append(f"{etiqueta}: el bloque «{texto}» no tiene explicación")
 
+        parte_las_ramas(unidad["programa"]["bloques"])
         revisa_programa(f"{etiqueta} programa", unidad["programa"]["bloques"], permitidos)
 
         if len(unidad["intermedias"]) != 4:
             fallos.append(f"{etiqueta}: tiene {len(unidad['intermedias'])} prácticas intermedias y deben ser 4")
         for i, practica in enumerate(unidad["intermedias"], start=1):
+            parte_las_ramas(practica["solucion"])
             revisa_programa(f"{etiqueta} práctica {i}", practica["solucion"], permitidos)
 
         if len(unidad["practicas"]) != 2:
             fallos.append(f"{etiqueta}: tiene {len(unidad['practicas'])} programaciones de prueba y deben ser 2")
         for i, practica in enumerate(unidad["practicas"], start=1):
+            parte_las_ramas(practica["solucion"])
             revisa_programa(f"{etiqueta} prueba {i}", practica["solucion"], permitidos)
 
         if len(unidad["test"]) != 8:

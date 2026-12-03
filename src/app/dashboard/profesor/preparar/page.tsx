@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BlockChip, ProgramBlocks } from "@/components/brand/ProgramBlocks";
 import { ProgramaBloques } from "@/components/piezas/ProgramaBloques";
+import { sePuedeDibujarConLego } from "@/components/piezas/sePuedeDibujar";
 import { CourseTabs } from "@/components/profesor/CourseTabs";
 import { Enunciado } from "@/components/unidad/Enunciado";
 import { HubPorts } from "@/components/unidad/HubPorts";
@@ -50,7 +51,10 @@ function Bloques({
   label: string;
   lego: boolean;
 }) {
-  return lego ? (
+  // Un programa que el paquete no sabe dibujar se queda con el dibujo de
+  // siempre, aunque el interruptor esté puesto: mejor el de antes que uno
+  // con los bloques montados unos encima de otros.
+  return lego && sePuedeDibujarConLego(rows) ? (
     <ProgramaBloques rows={rows} label={label} />
   ) : (
     <ProgramBlocks rows={rows} label={label} />

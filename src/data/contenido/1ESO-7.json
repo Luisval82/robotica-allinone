@@ -95,6 +95,10 @@
         ]
       },
       {
+        "texto": "Si no",
+        "nivel": 1
+      },
+      {
         "texto": "escribir Hello",
         "nivel": 2,
         "valores": [
@@ -135,6 +139,10 @@
           "valores": [
             "SI"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 0
         },
         {
           "texto": "escribir Hello",
@@ -183,6 +191,10 @@
           "valores": [
             "rojo"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -499,6 +511,10 @@
           ]
         },
         {
+          "texto": "Si no",
+          "nivel": 1
+        },
+        {
           "texto": "escribir Hello",
           "nivel": 2,
           "valores": [
@@ -567,6 +583,10 @@
           "texto": "Tocar nota X segundos",
           "nivel": 1,
           "valor": "48 · 0.6"
+        },
+        {
+          "texto": "Si no",
+          "nivel": 0
         },
         {
           "texto": "Tocar nota X segundos",

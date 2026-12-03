@@ -150,6 +150,10 @@
           ]
         },
         {
+          "texto": "Si no",
+          "nivel": 1
+        },
+        {
           "texto": "poner luz del botón central en rojo",
           "nivel": 2,
           "valores": [
@@ -550,6 +554,10 @@
             "90",
             "grados"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "escribir Hello",

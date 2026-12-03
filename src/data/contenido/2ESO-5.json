@@ -90,11 +90,19 @@
         ]
       },
       {
+        "texto": "Si no",
+        "nivel": 2
+      },
+      {
         "texto": "empezar a mover derecha: 30",
         "nivel": 3,
         "valores": [
           "derecha: -30"
         ]
+      },
+      {
+        "texto": "Si no",
+        "nivel": 1
       },
       {
         "texto": "parar movimiento",
@@ -128,6 +136,10 @@
           "valores": [
             "verde"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -255,6 +267,10 @@
           "valores": [
             "derecha: 30"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "empezar a mover derecha: 30",
@@ -455,11 +471,19 @@
           ]
         },
         {
+          "texto": "Si no",
+          "nivel": 2
+        },
+        {
           "texto": "empezar a mover derecha: 30",
           "nivel": 3,
           "valores": [
             "derecha: -30"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "parar movimiento",
