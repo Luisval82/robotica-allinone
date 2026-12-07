@@ -25,6 +25,7 @@ import {
   type NodoTaller,
 } from "@/lib/taller";
 import { MesaBloquesLego } from "@/components/unidad/MesaBloquesLego";
+import { sePuedeDibujarConLego } from "@/components/piezas/sePuedeDibujar";
 import { USAR_BLOQUES_LEGO } from "@/lib/bloques-lego";
 import type { ProgramRow } from "@/lib/types";
 
@@ -361,7 +362,14 @@ function montar(mesa: MesaDeTrabajo, arbol: NodoTaller[]): void {
  * y a false vuelve la de antes, intacta.
  */
 export function EditorBloques(props: PropsDeLaMesa) {
-  return USAR_BLOQUES_LEGO ? (
+  // En una mesa cerrada —la entrega ya corregida, la solución oficial, las
+  // vistas del profesor— nadie puede separar las pilas con el dedo, así que
+  // los programas que el paquete no sabe colocar se abren con la mesa de
+  // siempre. En la mesa que se edita se quedan con los bloques de LEGO: ahí
+  // el alumno arrastra los sombreros donde quiera.
+  const conBloquesLego =
+    USAR_BLOQUES_LEGO && (!props.soloLectura || sePuedeDibujarConLego(props.filas));
+  return conBloquesLego ? (
     <MesaBloquesLego {...props} />
   ) : (
     <EditorBloquesAnterior {...props} />
