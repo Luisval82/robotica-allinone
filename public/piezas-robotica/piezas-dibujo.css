@@ -1,0 +1,26 @@
+/* Hub con puertos */
+.pd-puertos { --hubw: clamp(150px, 14vw, 190px); }
+.pd-grid { position: relative; display: grid; grid-template-rows: repeat(3, auto); align-content: space-evenly; gap: 22px; padding: 12px 0; min-height: calc(var(--hubw) * 1.45 + 16px); }
+.pd-fila { display: grid; grid-template-columns: minmax(0, 1fr) 26px 40px calc(var(--hubw) + 24px) 40px 26px minmax(0, 1fr); align-items: center; }
+.pd-caja { border: 2px dashed #d9dde2; border-radius: 16px; padding: 14px 18px; color: #8b9097; font-size: 15px; min-height: 52px; display: flex; align-items: center; }
+.pd-caja.ocupado { border-style: solid; border-color: #b9dcf2; background: #f2f9fe; color: #1b1b1b; font-weight: 600; }
+.pd-guion { height: 4px; border-radius: 2px; background: #e3e6ea; margin: 0 4px; }
+.pd-letra { width: 40px; height: 40px; border-radius: 50%; background: #eef0f3; display: grid; place-items: center; font-weight: 800; color: #444; }
+.pd-centro { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: var(--hubw); }
+.pd-centro svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 6px 10px rgba(0,0,0,.08)); }
+.pd-dentro { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 18px; }
+.pd-dentro b { color: #555; font-size: 14px; letter-spacing: .4px; margin-right: 4px; }
+.pd-dentro span { background: #fff3c4; border-radius: 999px; padding: 7px 16px; font-weight: 600; font-size: 14px; }
+.pd-nota { margin: 14px 0 0; color: #333; }
+@media (max-width: 760px) {
+  .pd-puertos { --hubw: 104px; }
+  .pd-fila { grid-template-columns: minmax(0, 1fr) 30px 116px 30px minmax(0, 1fr); }
+  .pd-guion { display: none; }
+  .pd-letra { width: 30px; height: 30px; font-size: 13px; }
+}
+/* Vigas */
+.pd-vigas { display: flex; flex-direction: column; gap: 14px; }
+.pd-viga { display: grid; grid-template-columns: 34px minmax(0, 1fr) 44px; align-items: center; gap: 10px; }
+.pd-viga b { font-size: 18px; text-align: right; }
+.pd-viga span { color: #555; font-size: 16px; text-align: right; }
+.pd-barra svg { display: block; height: auto; max-width: 100%; }

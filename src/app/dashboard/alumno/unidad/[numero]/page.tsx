@@ -5,6 +5,7 @@ import { BlockChip, ProgramBlocks } from "@/components/brand/ProgramBlocks";
 import { EntregaBox, type EntregaView } from "@/components/unidad/EntregaBox";
 import { HubPorts } from "@/components/unidad/HubPorts";
 import { IpadWorkflowBanner } from "@/components/unidad/IpadWorkflowBanner";
+import { BotonModeloLego } from "@/components/piezas/BotonModeloLego";
 import { CarruselMontaje } from "@/components/unidad/CarruselMontaje";
 import { PiezasNecesarias } from "@/components/unidad/PiezasNecesarias";
 import { PracticasIntermedias } from "@/components/unidad/PracticasIntermedias";
@@ -389,6 +390,7 @@ export default async function UnidadPage({ params }: { params: Promise<{ numero:
         >
           {contenido ? (
             <div className="grid gap-5">
+              <BotonModeloLego curso={curso} unidad={numero} />
               <PiezasNecesarias
                 materiales={contenido.construccion.materiales ?? []}
                 descripcion={contenido.construccion.piezas}

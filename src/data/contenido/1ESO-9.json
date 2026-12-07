@@ -61,9 +61,7 @@
       {
         "texto": "Cuando el color es",
         "nivel": 0,
-        "valores": [
-          "verde D"
-        ]
+        "valor": "verde D"
       },
       {
         "texto": "A ir durante 1 rotaciones",
@@ -78,16 +76,12 @@
       {
         "texto": "Enviar mensaje",
         "nivel": 0,
-        "valores": [
-          "empezar"
-        ]
+        "valor": "empezar"
       },
       {
         "texto": "Cuando se reciba el mensaje",
         "nivel": 0,
-        "valores": [
-          "empezar"
-        ]
+        "valor": "empezar"
       },
       {
         "texto": "escribir Hello",
@@ -115,9 +109,7 @@
       {
         "texto": "Cuando está más próximo a",
         "nivel": 0,
-        "valores": [
-          "E 10 cm"
-        ]
+        "valor": "E 10 cm"
       },
       {
         "texto": "A parar motor",
@@ -145,9 +137,7 @@
         {
           "texto": "Cuando se presiona el botón del Hub",
           "nivel": 0,
-          "valores": [
-            "botón central"
-          ]
+          "valor": "botón central"
         },
         {
           "texto": "escribir Hello",
@@ -159,9 +149,7 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "60 · 0.4"
-          ]
+          "valor": "60 · 0.4"
         }
       ],
       "notas": "Primer programa del curso que no empieza por «Cuando se inicia el programa». Conviene pararse en ello.",
@@ -186,9 +174,7 @@
         {
           "texto": "Cuando el color es",
           "nivel": 0,
-          "valores": [
-            "verde D"
-          ]
+          "valor": "verde D"
         },
         {
           "texto": "A ir durante 1 rotaciones",
@@ -203,9 +189,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "3"
-          ]
+          "valor": "3"
         },
         {
           "texto": "A ir durante 1 rotaciones",
@@ -229,23 +213,17 @@
         {
           "texto": "Cuando se presiona el botón del Hub",
           "nivel": 0,
-          "valores": [
-            "botón central"
-          ]
+          "valor": "botón central"
         },
         {
           "texto": "Enviar mensaje",
           "nivel": 0,
-          "valores": [
-            "empezar"
-          ]
+          "valor": "empezar"
         },
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "empezar"
-          ]
+          "valor": "empezar"
         },
         {
           "texto": "escribir Hello",
@@ -283,9 +261,7 @@
         {
           "texto": "Cuando está más próximo a",
           "nivel": 0,
-          "valores": [
-            "E 10 cm"
-          ]
+          "valor": "E 10 cm"
         },
         {
           "texto": "A parar motor",
@@ -304,9 +280,7 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "48 · 1"
-          ]
+          "valor": "48 · 1"
         }
       ],
       "notas": "La seguridad siempre va en su propio programa: si estuviera dentro del bucle del tiovivo, solo miraría cuando le tocara turno.",
@@ -480,9 +454,7 @@
         {
           "texto": "Cuando el color es",
           "nivel": 0,
-          "valores": [
-            "verde D"
-          ]
+          "valor": "verde D"
         },
         {
           "texto": "A ir durante 1 rotaciones",
@@ -497,16 +469,12 @@
         {
           "texto": "Enviar mensaje",
           "nivel": 0,
-          "valores": [
-            "empezar"
-          ]
+          "valor": "empezar"
         },
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "empezar"
-          ]
+          "valor": "empezar"
         },
         {
           "texto": "escribir Hello",
@@ -534,9 +502,7 @@
         {
           "texto": "Cuando está más próximo a",
           "nivel": 0,
-          "valores": [
-            "E 10 cm"
-          ]
+          "valor": "E 10 cm"
         },
         {
           "texto": "A parar motor",
@@ -572,16 +538,12 @@
         {
           "texto": "Cuando se presiona el botón del Hub",
           "nivel": 0,
-          "valores": [
-            "botón central"
-          ]
+          "valor": "botón central"
         },
         {
           "texto": "Esperar hasta que",
           "nivel": 0,
-          "valores": [
-            "¿Está presionado? F"
-          ]
+          "valor": "¿Está presionado? F"
         },
         {
           "texto": "A parar motor",
@@ -607,9 +569,7 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "40 · 1.5"
-          ]
+          "valor": "40 · 1.5"
         }
       ],
       "notas": "El sensor de fuerza no tiene sombrero propio, así que se arranca con el botón del Hub y se espera a que lo aprieten. Vale también con el sombrero de inicio."

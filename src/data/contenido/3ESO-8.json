@@ -66,9 +66,7 @@
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "avanzar baldosas (baldosas)"
-        ]
+        "valor": "avanzar baldosas (baldosas)"
       },
       {
         "texto": "mover ↑ durante 10 rotaciones",
@@ -82,9 +80,7 @@
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "curva (grados)"
-        ]
+        "valor": "curva (grados)"
       },
       {
         "texto": "mover derecha: 30 durante 10 rotaciones",
@@ -98,79 +94,57 @@
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "horquilla (altura)"
-        ]
+        "valor": "horquilla (altura)"
       },
       {
         "texto": "Ir a la posición relativa del motor a velocidad",
         "nivel": 1,
-        "valores": [
-          "C · altura · 25"
-        ]
+        "valor": "C · altura · 25"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "coger"
-        ]
+        "valor": "coger"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "horquilla (0)"
-        ]
+        "valor": "horquilla (0)"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "avanzar baldosas (0.5)"
-        ]
+        "valor": "avanzar baldosas (0.5)"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "horquilla (120)"
-        ]
+        "valor": "horquilla (120)"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "ciclo"
-        ]
+        "valor": "ciclo"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "coger"
-        ]
+        "valor": "coger"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "curva (90)"
-        ]
+        "valor": "curva (90)"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "avanzar baldosas (1)"
-        ]
+        "valor": "avanzar baldosas (1)"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "horquilla (0)"
-        ]
+        "valor": "horquilla (0)"
       },
       {
         "texto": "Cuando se inicia el programa",
@@ -194,30 +168,22 @@
       {
         "texto": "Fijar aceleración del motor",
         "nivel": 0,
-        "valores": [
-          "C · suave"
-        ]
+        "valor": "C · suave"
       },
       {
         "texto": "Fijar la posición relativa en…",
         "nivel": 0,
-        "valores": [
-          "C · 0"
-        ]
+        "valor": "C · 0"
       },
       {
         "texto": "Repetir bucle",
         "nivel": 0,
-        "valores": [
-          "3"
-        ]
+        "valor": "3"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "ciclo"
-        ]
+        "valor": "ciclo"
       }
     ]
   },
@@ -231,16 +197,12 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "horquilla (altura)"
-          ]
+          "valor": "horquilla (altura)"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 1,
-          "valores": [
-            "C · altura · 25"
-          ]
+          "valor": "C · altura · 25"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -249,33 +211,36 @@
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "C · 0"
-          ]
+          "valor": "C · 0"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "horquilla (120)"
-          ]
+          "valor": "horquilla (120)"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "horquilla (0)"
-          ]
+          "valor": "horquilla (0)"
         }
       ],
-      "notas": "Los 120 grados son de ejemplo: cada montaje tiene los suyos y hay que medirlos a mano."
+      "notas": "Los 120 grados son de ejemplo: cada montaje tiene los suyos y hay que medirlos a mano.",
+      "pasos": [
+        {
+          "texto": "Pon la posición relativa del motor C a 0 y crea un bloque llamado horquilla con un hueco de altura que lo lleve a esa posición a velocidad 25"
+        },
+        {
+          "texto": "Llámalo con 120"
+        },
+        {
+          "texto": "Espera un segundo y llámalo con 0"
+        }
+      ]
     },
     {
       "practica": 2,
@@ -290,30 +255,22 @@
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "C · 0"
-          ]
+          "valor": "C · 0"
         },
         {
           "texto": "Fijar aceleración del motor",
           "nivel": 0,
-          "valores": [
-            "C · de golpe"
-          ]
+          "valor": "C · de golpe"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 0,
-          "valores": [
-            "C · 120 · 40"
-          ]
+          "valor": "C · 120 · 40"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "2"
-          ]
+          "valor": "2"
         },
         {
           "texto": "A ir por la ruta más corta a la posición 0",
@@ -327,19 +284,26 @@
         {
           "texto": "Fijar aceleración del motor",
           "nivel": 0,
-          "valores": [
-            "C · suave"
-          ]
+          "valor": "C · suave"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 0,
-          "valores": [
-            "C · 120 · 40"
-          ]
+          "valor": "C · 120 · 40"
         }
       ],
-      "notas": "Dos subidas idénticas con una línea de diferencia. Es la demostración de para qué sirve la aceleración."
+      "notas": "Dos subidas idénticas con una línea de diferencia. Es la demostración de para qué sirve la aceleración.",
+      "pasos": [
+        {
+          "texto": "Pon una torre de piezas sobre la horquilla y súbela con la aceleración de golpe"
+        },
+        {
+          "texto": "Repite la subida con la aceleración suave"
+        },
+        {
+          "texto": "Compara qué pasa con la carga"
+        }
+      ]
     },
     {
       "practica": 3,
@@ -350,9 +314,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "curva (grados)"
-          ]
+          "valor": "curva (grados)"
         },
         {
           "texto": "mover derecha: 30 durante 10 rotaciones",
@@ -384,19 +346,26 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "curva (90)"
-          ]
+          "valor": "curva (90)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "curva (180)"
-          ]
+          "valor": "curva (180)"
         }
       ],
-      "notas": "La curva no es el giro sobre el sitio: aquí el robot describe un arco y se desplaza."
+      "notas": "La curva no es el giro sobre el sitio: aquí el robot describe un arco y se desplaza.",
+      "pasos": [
+        {
+          "texto": "Crea un bloque llamado curva con un hueco de grados que mueva la base con una rueda más rápida que la otra durante esos grados"
+        },
+        {
+          "texto": "Llámalo con 90 grados"
+        },
+        {
+          "texto": "Llámalo después con 180"
+        }
+      ]
     },
     {
       "practica": 4,
@@ -407,9 +376,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avanzar baldosas (baldosas)"
-          ]
+          "valor": "avanzar baldosas (baldosas)"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -423,44 +390,32 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "horquilla (altura)"
-          ]
+          "valor": "horquilla (altura)"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 1,
-          "valores": [
-            "C · altura · 25"
-          ]
+          "valor": "C · altura · 25"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "coger"
-          ]
+          "valor": "coger"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "horquilla (0)"
-          ]
+          "valor": "horquilla (0)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "avanzar baldosas (0.5)"
-          ]
+          "valor": "avanzar baldosas (0.5)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "horquilla (120)"
-          ]
+          "valor": "horquilla (120)"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -476,16 +431,12 @@
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "C · 0"
-          ]
+          "valor": "C · 0"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "coger"
-          ]
+          "valor": "coger"
         }
       ],
       "notas": "Tres definiciones y una llamada. Aquí ya se nota el salto: el programa principal tiene una línea.",
@@ -507,7 +458,18 @@
             "marca": "horquilla (120): sube la carga"
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Crea un bloque llamado coger que llame a horquilla con 0, a avanzar baldosas con media y a horquilla con 120"
+        },
+        {
+          "texto": "Llámalo una vez"
+        },
+        {
+          "texto": "Comprueba que recoge la carga"
+        }
+      ]
     }
   ],
   "construccion": {
@@ -536,6 +498,29 @@
       {
         "titulo": "La prueba de la altura",
         "texto": "Pon la horquilla abajo y gira el motor grande a mano hasta arriba contando las vueltas. Eso te da los grados que va a llevar el bloque horquilla; anótalos antes de programar."
+      }
+    ],
+    "materiales": [
+      {
+        "pieza": "motor-grande"
+      },
+      {
+        "pieza": "distancia"
+      },
+      {
+        "pieza": "marco",
+        "cantidad": 2
+      },
+      {
+        "pieza": "viga",
+        "cantidad": 8
+      },
+      {
+        "pieza": "eje",
+        "cantidad": 2
+      },
+      {
+        "pieza": "pasador"
       }
     ]
   },
@@ -637,9 +622,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avanzar baldosas (baldosas)"
-          ]
+          "valor": "avanzar baldosas (baldosas)"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -653,9 +636,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "curva (grados)"
-          ]
+          "valor": "curva (grados)"
         },
         {
           "texto": "mover derecha: 30 durante 10 rotaciones",
@@ -669,44 +650,32 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "horquilla (altura)"
-          ]
+          "valor": "horquilla (altura)"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 1,
-          "valores": [
-            "C · altura · 25"
-          ]
+          "valor": "C · altura · 25"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "coger"
-          ]
+          "valor": "coger"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "horquilla (0)"
-          ]
+          "valor": "horquilla (0)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "avanzar baldosas (0.5)"
-          ]
+          "valor": "avanzar baldosas (0.5)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "horquilla (120)"
-          ]
+          "valor": "horquilla (120)"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -730,23 +699,17 @@
         {
           "texto": "Fijar aceleración del motor",
           "nivel": 0,
-          "valores": [
-            "C · suave"
-          ]
+          "valor": "C · suave"
         },
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "C · 0"
-          ]
+          "valor": "C · 0"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "coger"
-          ]
+          "valor": "coger"
         }
       ],
       "notas": "Cinco pilas: cuatro definiciones y el programa. En el principal no puede quedar ni un bloque de motor suelto.",
@@ -767,7 +730,18 @@
             "marca": "horquilla (120): «coger» hecho"
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Crea cuatro bloques propios: avanzar baldosas, curva con hueco de grados, horquilla con hueco de altura y coger, que llame a horquilla con 0, a avanzar baldosas con media y a horquilla con 120"
+        },
+        {
+          "texto": "Pon la carga media baldosa por delante"
+        },
+        {
+          "texto": "En el programa principal, prepara la base, pon la aceleración del motor C en suave, pon su posición a 0 y llama a coger"
+        }
+      ]
     },
     {
       "titulo": "El ciclo repetido tres veces",
@@ -776,9 +750,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avanzar baldosas (baldosas)"
-          ]
+          "valor": "avanzar baldosas (baldosas)"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -792,9 +764,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "curva (grados)"
-          ]
+          "valor": "curva (grados)"
         },
         {
           "texto": "mover derecha: 30 durante 10 rotaciones",
@@ -808,79 +778,57 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "horquilla (altura)"
-          ]
+          "valor": "horquilla (altura)"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 1,
-          "valores": [
-            "C · altura · 25"
-          ]
+          "valor": "C · altura · 25"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "coger"
-          ]
+          "valor": "coger"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "horquilla (0)"
-          ]
+          "valor": "horquilla (0)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "avanzar baldosas (0.5)"
-          ]
+          "valor": "avanzar baldosas (0.5)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "horquilla (120)"
-          ]
+          "valor": "horquilla (120)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "ciclo"
-          ]
+          "valor": "ciclo"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "coger"
-          ]
+          "valor": "coger"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "curva (90)"
-          ]
+          "valor": "curva (90)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "avanzar baldosas (1)"
-          ]
+          "valor": "avanzar baldosas (1)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "horquilla (0)"
-          ]
+          "valor": "horquilla (0)"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -904,30 +852,22 @@
         {
           "texto": "Fijar aceleración del motor",
           "nivel": 0,
-          "valores": [
-            "C · suave"
-          ]
+          "valor": "C · suave"
         },
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "C · 0"
-          ]
+          "valor": "C · 0"
         },
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "3"
-          ]
+          "valor": "3"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "ciclo"
-          ]
+          "valor": "ciclo"
         },
         {
           "texto": "escribir Hello",
@@ -962,7 +902,18 @@
             "marca": "horquilla (0): suelta"
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Añade un bloque llamado ciclo que llame a coger, a curva con 90, a avanzar baldosas con 1 y a horquilla con 0"
+        },
+        {
+          "texto": "Repite en el programa principal tres veces llamar a ciclo"
+        },
+        {
+          "texto": "Escribe FIN al terminar"
+        }
+      ]
     }
   ]
 }

@@ -70,16 +70,12 @@
       {
         "texto": "Esperar hasta que",
         "nivel": 1,
-        "valores": [
-          "¿Está más próximo a? E 5 cm"
-        ]
+        "valor": "¿Está más próximo a? E 5 cm"
       },
       {
         "texto": "Si... entonces... Si no...",
         "nivel": 1,
-        "valores": [
-          "¿Es de color verde? D"
-        ]
+        "valor": "¿Es de color verde? D"
       },
       {
         "texto": "escribir Hello",
@@ -97,6 +93,10 @@
           "90",
           "grados"
         ]
+      },
+      {
+        "texto": "Si no",
+        "nivel": 1
       },
       {
         "texto": "escribir Hello",
@@ -131,9 +131,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 0,
-          "valores": [
-            "¿Es de color verde? D"
-          ]
+          "valor": "¿Es de color verde? D"
         },
         {
           "texto": "escribir Hello",
@@ -141,6 +139,10 @@
           "valores": [
             "SI"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 0
         },
         {
           "texto": "escribir Hello",
@@ -181,9 +183,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "¿Es la luz reflejada < 30? D"
-          ]
+          "valor": "¿Es la luz reflejada < 30? D"
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -191,6 +191,10 @@
           "valores": [
             "rojo"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -231,9 +235,7 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "¿Está más próximo a? E 10 cm"
-          ]
+          "valor": "¿Está más próximo a? E 10 cm"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -273,9 +275,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         },
         {
           "texto": "fijar píxel en 1 , 1 al 100 %",
@@ -289,9 +289,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         },
         {
           "texto": "fijar píxel en 1 , 1 al 100 %",
@@ -305,9 +303,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         },
         {
           "texto": "fijar píxel en 1 , 1 al 100 %",
@@ -321,9 +317,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         },
         {
           "texto": "fijar píxel en 1 , 1 al 100 %",
@@ -492,16 +486,12 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "¿Está más próximo a? E 5 cm"
-          ]
+          "valor": "¿Está más próximo a? E 5 cm"
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "¿Es de color verde? D"
-          ]
+          "valor": "¿Es de color verde? D"
         },
         {
           "texto": "escribir Hello",
@@ -519,6 +509,10 @@
             "90",
             "grados"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "escribir Hello",
@@ -565,9 +559,7 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "¿Está más próximo a? E 12 cm"
-          ]
+          "valor": "¿Está más próximo a? E 12 cm"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -585,23 +577,21 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 0,
-          "valores": [
-            "¿Es de color rojo? D"
-          ]
+          "valor": "¿Es de color rojo? D"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 1,
-          "valores": [
-            "48 · 0.6"
-          ]
+          "valor": "48 · 0.6"
+        },
+        {
+          "texto": "Si no",
+          "nivel": 0
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 1,
-          "valores": [
-            "84 · 0.6"
-          ]
+          "valor": "84 · 0.6"
         }
       ],
       "notas": "Encadena las tres cosas de la unidad: bucle con condición de salida, parada y decisión de dos caminos."

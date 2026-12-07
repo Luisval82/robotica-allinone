@@ -72,93 +72,67 @@
       {
         "texto": "Fijar la posición relativa en…",
         "nivel": 0,
-        "valores": [
-          "B · 0"
-        ]
+        "valor": "B · 0"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "paso · 0"
-        ]
+        "valor": "paso = 0"
       },
       {
         "texto": "Repetir bucle",
         "nivel": 0,
-        "valores": [
-          "18"
-        ]
+        "valor": "18"
       },
       {
         "texto": "Ir a la posición relativa del motor a velocidad",
         "nivel": 1,
-        "valores": [
-          "B · paso × 10 · 30"
-        ]
+        "valor": "B · paso × 10 · 30"
       },
       {
         "texto": "Añadir elemento a lista",
         "nivel": 1,
-        "valores": [
-          "medidas · Distancia E"
-        ]
+        "valor": "medidas · Distancia E"
       },
       {
         "texto": "Extensión Gráfico de líneas",
         "nivel": 1,
-        "valores": [
-          "Distancia E"
-        ]
+        "valor": "Distancia E"
       },
       {
         "texto": "Cambiar variable por",
         "nivel": 1,
-        "valores": [
-          "paso · 1"
-        ]
+        "valor": "paso por 1"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "minimo · Elemento 1 de medidas"
-        ]
+        "valor": "minimo = Elemento 1 de medidas"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "paso · 1"
-        ]
+        "valor": "paso = 1"
       },
       {
         "texto": "Repetir bucle hasta",
         "nivel": 0,
-        "valores": [
-          "paso > Longitud de lista medidas"
-        ]
+        "valor": "paso > Longitud de lista medidas"
       },
       {
         "texto": "Si... entonces...",
         "nivel": 1,
-        "valores": [
-          "Elemento paso de medidas < minimo"
-        ]
+        "valor": "Elemento paso de medidas < minimo"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 2,
-        "valores": [
-          "minimo · Elemento paso de medidas"
-        ]
+        "valor": "minimo = Elemento paso de medidas"
       },
       {
         "texto": "Cambiar variable por",
         "nivel": 1,
-        "valores": [
-          "paso · 1"
-        ]
+        "valor": "paso por 1"
       },
       {
         "texto": "escribir Hello",
@@ -183,23 +157,17 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "20"
-          ]
+          "valor": "20"
         },
         {
           "texto": "Extensión Gráfico de líneas",
           "nivel": 1,
-          "valores": [
-            "Distancia E"
-          ]
+          "valor": "Distancia E"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.2"
-          ]
+          "valor": "0.2"
         }
       ],
       "notas": "Moviendo la mano sale una curva. Es lo que convierte una medida en algo que se puede mirar.",
@@ -225,44 +193,32 @@
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "B · 0"
-          ]
+          "valor": "B · 0"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "paso · 0"
-          ]
+          "valor": "paso = 0"
         },
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "18"
-          ]
+          "valor": "18"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 1,
-          "valores": [
-            "B · paso × 10 · 30"
-          ]
+          "valor": "B · paso × 10 · 30"
         },
         {
           "texto": "Extensión Gráfico de líneas",
           "nivel": 1,
-          "valores": [
-            "Distancia E"
-          ]
+          "valor": "Distancia E"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso por 1"
         }
       ],
       "notas": "Dieciocho pasos de diez grados son 180: media vuelta. El gráfico sale con un valle donde haya algo.",
@@ -288,51 +244,37 @@
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "B · 0"
-          ]
+          "valor": "B · 0"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "paso · 0"
-          ]
+          "valor": "paso = 0"
         },
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "18"
-          ]
+          "valor": "18"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 1,
-          "valores": [
-            "B · paso × 10 · 30"
-          ]
+          "valor": "B · paso × 10 · 30"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 1,
-          "valores": [
-            "medidas · Distancia E"
-          ]
+          "valor": "medidas · Distancia E"
         },
         {
           "texto": "Extensión Gráfico de líneas",
           "nivel": 1,
-          "valores": [
-            "Distancia E"
-          ]
+          "valor": "Distancia E"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso por 1"
         },
         {
           "texto": "escribir Hello",
@@ -365,44 +307,32 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "minimo · Elemento 1 de medidas"
-          ]
+          "valor": "minimo = Elemento 1 de medidas"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso = 1"
         },
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "paso > Longitud de lista medidas"
-          ]
+          "valor": "paso > Longitud de lista medidas"
         },
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "Elemento paso de medidas < minimo"
-          ]
+          "valor": "Elemento paso de medidas < minimo"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "minimo · Elemento paso de medidas"
-          ]
+          "valor": "minimo = Elemento paso de medidas"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso por 1"
         },
         {
           "texto": "escribir Hello",
@@ -595,93 +525,67 @@
         {
           "texto": "Fijar la posición relativa en…",
           "nivel": 0,
-          "valores": [
-            "B · 0"
-          ]
+          "valor": "B · 0"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "paso · 0"
-          ]
+          "valor": "paso = 0"
         },
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "18"
-          ]
+          "valor": "18"
         },
         {
           "texto": "Ir a la posición relativa del motor a velocidad",
           "nivel": 1,
-          "valores": [
-            "B · paso × 10 · 30"
-          ]
+          "valor": "B · paso × 10 · 30"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 1,
-          "valores": [
-            "medidas · Distancia E"
-          ]
+          "valor": "medidas · Distancia E"
         },
         {
           "texto": "Extensión Gráfico de líneas",
           "nivel": 1,
-          "valores": [
-            "Distancia E"
-          ]
+          "valor": "Distancia E"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso por 1"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "minimo · Elemento 1 de medidas"
-          ]
+          "valor": "minimo = Elemento 1 de medidas"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso = 1"
         },
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "paso > Longitud de lista medidas"
-          ]
+          "valor": "paso > Longitud de lista medidas"
         },
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "Elemento paso de medidas < minimo"
-          ]
+          "valor": "Elemento paso de medidas < minimo"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "minimo · Elemento paso de medidas"
-          ]
+          "valor": "minimo = Elemento paso de medidas"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso por 1"
         },
         {
           "texto": "escribir Hello",
@@ -712,9 +616,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "contados · 0"
-          ]
+          "valor": "contados = 0"
         },
         {
           "texto": "A fijar velocidad al 75 %",
@@ -739,9 +641,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Luz reflejada D > 60"
-          ]
+          "valor": "Luz reflejada D > 60"
         },
         {
           "texto": "A parar motor",
@@ -753,9 +653,7 @@
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "contados · 1"
-          ]
+          "valor": "contados por 1"
         },
         {
           "texto": "A encender ojos",
@@ -775,9 +673,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Luz reflejada D < 40"
-          ]
+          "valor": "Luz reflejada D < 40"
         }
       ],
       "notas": "Junta el motor grande, el sensor de color con umbral y un contador. Los dos umbrales distintos evitan contar en ráfaga, como en la báscula.",

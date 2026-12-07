@@ -2,6 +2,9 @@ import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BlockChip, ProgramBlocks } from "@/components/brand/ProgramBlocks";
+import { BotonModeloLego } from "@/components/piezas/BotonModeloLego";
+import { ProgramaBloques } from "@/components/piezas/ProgramaBloques";
+import { sePuedeDibujarConLego } from "@/components/piezas/sePuedeDibujar";
 import { CourseTabs } from "@/components/profesor/CourseTabs";
 import { Enunciado } from "@/components/unidad/Enunciado";
 import { HubPorts } from "@/components/unidad/HubPorts";
@@ -13,7 +16,14 @@ import { RecorridoBaldosas } from "@/components/unidad/RecorridoBaldosas";
 import { SueloBaldosas } from "@/components/unidad/SueloBaldosas";
 import { ejemploDeBloque, getContenido, getPracticasIntermediasDeUnidad } from "@/lib/contenido";
 import { firstParam } from "@/lib/format";
-import { COURSE_LABEL, COURSES, UNIT_NUMBERS, isCourse, type Course } from "@/lib/types";
+import {
+  COURSE_LABEL,
+  COURSES,
+  UNIT_NUMBERS,
+  isCourse,
+  type Course,
+  type ProgramRow,
+} from "@/lib/types";
 import { getHubSetup, getUnidadesDeCurso } from "@/lib/unidades";
 
 export const metadata: Metadata = { title: "Preparar clases" };
@@ -21,6 +31,36 @@ export const metadata: Metadata = { title: "Preparar clases" };
 const PATH = "/dashboard/profesor/preparar";
 
 const EVALUACION = ["", "1.ª evaluación", "2.ª evaluación", "3.ª evaluación"];
+
+/**
+ * Si los bloques de ejemplo de esta página se dibujan con los bloques reales
+ * de LEGO. Ponlo a false y vuelve el dibujo de siempre en toda la página, sin
+ * tocar nada más: es el único interruptor.
+ */
+const BLOQUES_LEGO = true;
+
+/**
+ * Un programa en su hueco: con los bloques reales donde toca, y con el dibujo
+ * de siempre donde no. Mismo hueco y mismas filas en los dos casos.
+ */
+function Bloques({
+  rows,
+  label,
+  lego,
+}: {
+  rows: ProgramRow[];
+  label: string;
+  lego: boolean;
+}) {
+  // Un programa que el paquete no sabe dibujar se queda con el dibujo de
+  // siempre, aunque el interruptor esté puesto: mejor el de antes que uno
+  // con los bloques montados unos encima de otros.
+  return lego && sePuedeDibujarConLego(rows) ? (
+    <ProgramaBloques rows={rows} label={label} />
+  ) : (
+    <ProgramBlocks rows={rows} label={label} />
+  );
+}
 const NIVEL = [
   "",
   "Nivel 1 · programas cortos y guiados",
@@ -89,6 +129,7 @@ export default async function PrepararClasesPage({
   const contenido = getContenido(curso, numero);
   const intermedias = getPracticasIntermediasDeUnidad(curso, numero);
   const setup = unidad ? getHubSetup(unidad) : null;
+  const lego = BLOQUES_LEGO;
 
   const explicacionDe = (texto: string) =>
     contenido?.bloques.find((item) => item.texto === texto)?.explicacion;
@@ -232,7 +273,11 @@ export default async function PrepararClasesPage({
                     className="grid items-start gap-x-5 gap-y-3 rounded-2xl bg-ink-50 p-4 md:grid-cols-[minmax(0,22rem)_1fr]"
                   >
                     <div className="max-w-full overflow-x-auto">
-                      <BlockChip texto={texto} className="text-[0.95rem]" />
+                      {lego ? (
+                        <ProgramaBloques rows={[{ texto, nivel: 0 }]} label={texto} />
+                      ) : (
+                        <BlockChip texto={texto} className="text-[0.95rem]" />
+                      )}
                     </div>
                     <div className="grid gap-3">
                       <p className="text-sm font-semibold text-ink-700">
@@ -244,7 +289,7 @@ export default async function PrepararClasesPage({
                           <p className="mb-2 text-xs font-extrabold uppercase tracking-widest text-ink-500">
                             Así se encaja
                           </p>
-                          <ProgramBlocks rows={ejemplo} label={`Ejemplo con ${texto}`} />
+                          <Bloques rows={ejemplo} label={`Ejemplo con ${texto}`} lego={lego} />
                         </div>
                       ) : null}
                     </div>
@@ -265,9 +310,10 @@ export default async function PrepararClasesPage({
                   {contenido.programa.explicacion}
                 </p>
                 <div className="mt-3 overflow-x-auto">
-                  <ProgramBlocks
+                  <Bloques
                     rows={contenido.programa.bloques}
                     label="Programa de ejemplo de la unidad"
+                    lego={lego}
                   />
                 </div>
               </div>
@@ -280,6 +326,9 @@ export default async function PrepararClasesPage({
             titulo="Teoría · el montaje"
             pie="Lo que hay que sacar de las cajas y en qué orden se monta"
           >
+            <div className="mb-5 grid">
+              <BotonModeloLego curso={curso} unidad={numero} />
+            </div>
             <PiezasNecesarias
               materiales={contenido.construccion.materiales ?? []}
               descripcion={contenido.construccion.piezas}
@@ -347,9 +396,10 @@ export default async function PrepararClasesPage({
                         Solución de ejemplo
                       </p>
                       <div className="overflow-x-auto rounded-xl bg-spike-50 p-4">
-                        <ProgramBlocks
+                        <Bloques
                           rows={practica.solucion}
                           label={`Solución de la práctica ${practica.practica}`}
+                          lego={lego}
                         />
                       </div>
                     </div>
@@ -425,9 +475,10 @@ export default async function PrepararClasesPage({
                       Solución oficial
                     </p>
                     <div className="overflow-x-auto rounded-xl bg-spike-50 p-4">
-                      <ProgramBlocks
+                      <Bloques
                         rows={practica.solucion}
                         label={`Solución oficial de la programación ${i + 1}`}
+                        lego={lego}
                       />
                     </div>
                   </div>

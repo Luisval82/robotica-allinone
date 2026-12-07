@@ -1,0 +1,348 @@
+{
+ "cartel-de-bienvenida": {
+  "descripcion": "Escribe Hola, enciende un corazón 2 segundos, toca una nota y apaga la pantalla.",
+  "programa": {
+   "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+     {
+      "type": "ev_start",
+      "next": {
+       "block": {
+        "type": "li_power",
+        "fields": {
+         "C": "#00b94d"
+        },
+        "next": {
+         "block": {
+          "type": "li_write",
+          "inputs": {
+           "TEXT": {
+            "shadow": {
+             "type": "spike_text",
+             "fields": {
+              "TEXT": "Hola"
+             }
+            }
+           }
+          },
+          "next": {
+           "block": {
+            "type": "li_on_for",
+            "fields": {
+             "PAT": "0909099999999990999000900"
+            },
+            "inputs": {
+             "N": {
+              "shadow": {
+               "type": "spike_num",
+               "fields": {
+                "NUM": 2
+               }
+              }
+             }
+            },
+            "next": {
+             "block": {
+              "type": "so_beep_for",
+              "inputs": {
+               "N": {
+                "shadow": {
+                 "type": "spike_num",
+                 "fields": {
+                  "NUM": 60
+                 }
+                }
+               },
+               "D": {
+                "shadow": {
+                 "type": "spike_num",
+                 "fields": {
+                  "NUM": 0.5
+                 }
+                }
+               }
+              },
+              "next": {
+               "block": {
+                "type": "li_off"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "x": 0,
+      "y": 0
+     }
+    ]
+   }
+  },
+  "filas": [
+   {
+    "texto": "Cuando se inicia el programa",
+    "nivel": 0,
+    "valores": []
+   },
+   {
+    "texto": "poner luz del botón central en rojo",
+    "nivel": 0,
+    "valores": [
+     "verde"
+    ]
+   },
+   {
+    "texto": "escribir Hello",
+    "nivel": 0,
+    "valores": [
+     "Hola"
+    ]
+   },
+   {
+    "texto": "encender dibujo durante 2 segundos",
+    "nivel": 0,
+    "valores": [
+     "cara contenta",
+     "2"
+    ]
+   },
+   {
+    "texto": "Tocar nota X segundos",
+    "nivel": 0,
+    "valor": "0.5"
+   },
+   {
+    "texto": "apagar píxeles",
+    "nivel": 0,
+    "valores": []
+   }
+  ]
+ },
+ "semaforo": {
+  "descripcion": "Verde, espera 2 s, amarillo, espera 2 s, rojo.",
+  "programa": {
+   "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+     {
+      "type": "ev_start",
+      "next": {
+       "block": {
+        "type": "li_power",
+        "fields": {
+         "C": "#00b94d"
+        },
+        "next": {
+         "block": {
+          "type": "ct_wait",
+          "inputs": {
+           "N": {
+            "shadow": {
+             "type": "spike_num",
+             "fields": {
+              "NUM": 2
+             }
+            }
+           }
+          },
+          "next": {
+           "block": {
+            "type": "li_power",
+            "fields": {
+             "C": "#ffd84a"
+            },
+            "next": {
+             "block": {
+              "type": "ct_wait",
+              "inputs": {
+               "N": {
+                "shadow": {
+                 "type": "spike_num",
+                 "fields": {
+                  "NUM": 2
+                 }
+                }
+               }
+              },
+              "next": {
+               "block": {
+                "type": "li_power",
+                "fields": {
+                 "C": "#ff0000"
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "x": 0,
+      "y": 0
+     }
+    ]
+   }
+  }
+ },
+ "cuadrado": {
+  "descripcion": "Ejemplo con un bucle: repite 4 veces avanzar 20 cm y girar 90 grados.",
+  "programa": {
+   "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+     {
+      "type": "ev_start",
+      "next": {
+       "block": {
+        "type": "mv_set_motors",
+        "fields": {
+         "PAIR": "A+B"
+        },
+        "next": {
+         "block": {
+          "type": "ct_repeat",
+          "inputs": {
+           "N": {
+            "shadow": {
+             "type": "spike_num",
+             "fields": {
+              "NUM": 4
+             }
+            }
+           },
+           "DO": {
+            "block": {
+             "type": "mv_move",
+             "fields": {
+              "DIR": "UP",
+              "UNIT": "cm"
+             },
+             "inputs": {
+              "N": {
+               "shadow": {
+                "type": "spike_num",
+                "fields": {
+                 "NUM": 20
+                }
+               }
+              }
+             },
+             "next": {
+              "block": {
+               "type": "mv_move",
+               "fields": {
+                "DIR": "RIGHT",
+                "UNIT": "degrees"
+               },
+               "inputs": {
+                "N": {
+                 "shadow": {
+                  "type": "spike_num",
+                  "fields": {
+                   "NUM": 90
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      },
+      "x": 0,
+      "y": 0
+     }
+    ]
+   }
+  },
+  "filas": [
+   {
+    "texto": "Cuando se inicia el programa",
+    "nivel": 0,
+    "valores": []
+   },
+   {
+    "texto": "fijar A+B como motores en movimiento",
+    "nivel": 0,
+    "valores": [
+     "A+B"
+    ]
+   },
+   {
+    "texto": "Repetir bucle",
+    "nivel": 0,
+    "valor": "4"
+   },
+   {
+    "texto": "mover ↑ durante 10 rotaciones",
+    "nivel": 1,
+    "valores": [
+     "↑",
+     "20",
+     "cm"
+    ]
+   },
+   {
+    "texto": "mover derecha: 30 durante 10 rotaciones",
+    "nivel": 1,
+    "valores": [
+     "derecha: 100",
+     "90",
+     "grados"
+    ]
+   }
+  ]
+ },
+ "contador": {
+  "descripcion": "Cada vez que se pulsa el sensor de fuerza (puerto F), la cuenta sube uno y se escribe en la pantalla. Solo en formato «filas».",
+  "filas": [
+   {
+    "texto": "Cuando se inicia el programa",
+    "nivel": 0,
+    "valores": []
+   },
+   {
+    "texto": "Fijar variable a",
+    "nivel": 0,
+    "valor": "cuenta = 0"
+   },
+   {
+    "texto": "Bucle infinito",
+    "nivel": 0
+   },
+   {
+    "texto": "Esperar hasta que",
+    "nivel": 1,
+    "valor": "F ¿se presione?"
+   },
+   {
+    "texto": "Cambiar variable por",
+    "nivel": 1,
+    "valor": "cuenta por 1"
+   },
+   {
+    "texto": "escribir Hello",
+    "nivel": 1,
+    "valores": [
+     "cuenta"
+    ]
+   },
+   {
+    "texto": "Esperar hasta que",
+    "nivel": 1,
+    "valor": "F ¿se suelte?"
+   }
+  ]
+ }
+}

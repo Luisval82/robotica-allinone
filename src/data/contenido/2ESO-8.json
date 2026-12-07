@@ -57,9 +57,7 @@
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "girar (grados)"
-        ]
+        "valor": "girar (grados)"
       },
       {
         "texto": "Fijar el ángulo de guiñada del Hub a 0",
@@ -75,16 +73,12 @@
       {
         "texto": "Repetir bucle hasta",
         "nivel": 1,
-        "valores": [
-          "ángulo de guiñada > grados"
-        ]
+        "valor": "ángulo de guiñada > grados"
       },
       {
         "texto": "Esperar X segundos",
         "nivel": 2,
-        "valores": [
-          "0.01"
-        ]
+        "valor": "0.01"
       },
       {
         "texto": "parar movimiento",
@@ -104,9 +98,7 @@
       {
         "texto": "Fijar motores de movimiento para que frenen al parar",
         "nivel": 0,
-        "valores": [
-          "frenar"
-        ]
+        "valor": "frenar"
       },
       {
         "texto": "fijar velocidad de movimiento al 50 %",
@@ -118,9 +110,7 @@
       {
         "texto": "Repetir bucle",
         "nivel": 0,
-        "valores": [
-          "4"
-        ]
+        "valor": "4"
       },
       {
         "texto": "mover ↑ durante 10 rotaciones",
@@ -134,9 +124,7 @@
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "girar (90)"
-        ]
+        "valor": "girar (90)"
       }
     ]
   },
@@ -150,16 +138,12 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avisar"
-          ]
+          "valor": "avisar"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 1,
-          "valores": [
-            "72 · 0.3"
-          ]
+          "valor": "72 · 0.3"
         },
         {
           "texto": "encender dibujo durante 2 segundos",
@@ -176,23 +160,17 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avisar"
-          ]
+          "valor": "avisar"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "avisar"
-          ]
+          "valor": "avisar"
         }
       ],
       "notas": "La definición es una pila aparte, igual que los sombreros. Verlo así les cuesta al principio.",
@@ -214,16 +192,12 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "pitar (nota)"
-          ]
+          "valor": "pitar (nota)"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 1,
-          "valores": [
-            "nota · 0.5"
-          ]
+          "valor": "nota · 0.5"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -232,23 +206,17 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "pitar (60)"
-          ]
+          "valor": "pitar (60)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "pitar (64)"
-          ]
+          "valor": "pitar (64)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "pitar (67)"
-          ]
+          "valor": "pitar (67)"
         }
       ],
       "notas": "Tres usos y una sola definición. Si quieren cambiar la duración, la cambian en un sitio.",
@@ -270,9 +238,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "girar (grados)"
-          ]
+          "valor": "girar (grados)"
         },
         {
           "texto": "Fijar el ángulo de guiñada del Hub a 0",
@@ -288,16 +254,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 1,
-          "valores": [
-            "ángulo de guiñada > grados"
-          ]
+          "valor": "ángulo de guiñada > grados"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 2,
-          "valores": [
-            "0.01"
-          ]
+          "valor": "0.01"
         },
         {
           "texto": "parar movimiento",
@@ -324,9 +286,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "girar (90)"
-          ]
+          "valor": "girar (90)"
         }
       ],
       "notas": "Es el giro de 1º metido en una caja con nombre. A partir de aquí, girar es una línea.",
@@ -371,9 +331,7 @@
         {
           "texto": "Cuando el cronómetro",
           "nivel": 0,
-          "valores": [
-            "> 20"
-          ]
+          "valor": "> 20"
         },
         {
           "texto": "parar movimiento",
@@ -547,9 +505,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "girar (grados)"
-          ]
+          "valor": "girar (grados)"
         },
         {
           "texto": "Fijar el ángulo de guiñada del Hub a 0",
@@ -565,16 +521,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 1,
-          "valores": [
-            "ángulo de guiñada > grados"
-          ]
+          "valor": "ángulo de guiñada > grados"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 2,
-          "valores": [
-            "0.01"
-          ]
+          "valor": "0.01"
         },
         {
           "texto": "parar movimiento",
@@ -594,9 +546,7 @@
         {
           "texto": "Fijar motores de movimiento para que frenen al parar",
           "nivel": 0,
-          "valores": [
-            "frenar"
-          ]
+          "valor": "frenar"
         },
         {
           "texto": "fijar 1 rotación del motor en 17.5 cm recorridos",
@@ -616,9 +566,7 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "4"
-          ]
+          "valor": "4"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -632,9 +580,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "girar (90)"
-          ]
+          "valor": "girar (90)"
         }
       ],
       "notas": "Dos pilas: la definición y el programa. El cuadrado tiene que cerrar, y si no cierra, se toca el bloque girar una sola vez.",
@@ -696,9 +642,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "girar (grados)"
-          ]
+          "valor": "girar (grados)"
         },
         {
           "texto": "Fijar el ángulo de guiñada del Hub a 0",
@@ -714,16 +658,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 1,
-          "valores": [
-            "ángulo de guiñada > grados"
-          ]
+          "valor": "ángulo de guiñada > grados"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 2,
-          "valores": [
-            "0.01"
-          ]
+          "valor": "0.01"
         },
         {
           "texto": "parar movimiento",
@@ -755,9 +695,7 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "3"
-          ]
+          "valor": "3"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -771,16 +709,12 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "girar (120)"
-          ]
+          "valor": "girar (120)"
         },
         {
           "texto": "Cuando el cronómetro",
           "nivel": 0,
-          "valores": [
-            "> 20"
-          ]
+          "valor": "> 20"
         },
         {
           "texto": "parar movimiento",

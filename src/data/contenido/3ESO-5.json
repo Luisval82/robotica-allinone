@@ -62,44 +62,36 @@
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "mirar (umbral)"
-        ]
+        "valor": "mirar (umbral)"
       },
       {
         "texto": "Si... entonces... Si no...",
         "nivel": 1,
-        "valores": [
-          "Luz reflejada D < umbral"
-        ]
+        "valor": "Luz reflejada D < umbral"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 2,
-        "valores": [
-          "decision · 1"
-        ]
+        "valor": "decision = 1"
+      },
+      {
+        "texto": "Si no",
+        "nivel": 1
       },
       {
         "texto": "Fijar variable a",
         "nivel": 2,
-        "valores": [
-          "decision · 2"
-        ]
+        "valor": "decision = 2"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 0,
-        "valores": [
-          "mover segun"
-        ]
+        "valor": "mover segun"
       },
       {
         "texto": "Si... entonces... Si no...",
         "nivel": 1,
-        "valores": [
-          "decision = 1"
-        ]
+        "valor": "decision = 1"
       },
       {
         "texto": "empezar a mover derecha: 30",
@@ -107,6 +99,10 @@
         "valores": [
           "derecha: 30"
         ]
+      },
+      {
+        "texto": "Si no",
+        "nivel": 1
       },
       {
         "texto": "empezar a mover derecha: 30",
@@ -140,16 +136,12 @@
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "mirar (45)"
-        ]
+        "valor": "mirar (45)"
       },
       {
         "texto": "Mis bloques: Crear un bloque con entradas",
         "nivel": 1,
-        "valores": [
-          "mover segun"
-        ]
+        "valor": "mover segun"
       }
     ]
   },
@@ -176,7 +168,18 @@
           ]
         }
       ],
-      "notas": "Sin estos dos números, el umbral es una suposición. Merece la pena que lo anoten en el cuaderno."
+      "notas": "Sin estos dos números, el umbral es una suposición. Merece la pena que lo anoten en el cuaderno.",
+      "pasos": [
+        {
+          "texto": "Pon un bucle infinito que escriba en la pantalla la luz reflejada del sensor de color"
+        },
+        {
+          "texto": "Pasa el robot del negro al blanco"
+        },
+        {
+          "texto": "Anota los dos números"
+        }
+      ]
     },
     {
       "practica": 2,
@@ -187,30 +190,26 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "mirar (umbral)"
-          ]
+          "valor": "mirar (umbral)"
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "Luz reflejada D < umbral"
-          ]
+          "valor": "Luz reflejada D < umbral"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "decision · 1"
-          ]
+          "valor": "decision = 1"
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "decision · 2"
-          ]
+          "valor": "decision = 2"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -223,9 +222,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "mirar (45)"
-          ]
+          "valor": "mirar (45)"
         },
         {
           "texto": "escribir Hello",
@@ -235,7 +232,18 @@
           ]
         }
       ],
-      "notas": "La idea de dejar la respuesta en una variable cuesta al principio. Verla cambiar en la pantalla al mover el robot a mano la aclara."
+      "notas": "La idea de dejar la respuesta en una variable cuesta al principio. Verla cambiar en la pantalla al mover el robot a mano la aclara.",
+      "pasos": [
+        {
+          "texto": "Crea un bloque llamado mirar con un hueco de umbral que ponga la variable decision a 1 si la luz reflejada es menor que el umbral, y a 2 si no"
+        },
+        {
+          "texto": "Llámalo con 45"
+        },
+        {
+          "texto": "Escribe la decision en la pantalla"
+        }
+      ]
     },
     {
       "practica": 3,
@@ -246,44 +254,40 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "mirar (umbral)"
-          ]
+          "valor": "mirar (umbral)"
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "Distancia E < 15"
-          ]
+          "valor": "Distancia E < 15"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "decision · 0"
-          ]
+          "valor": "decision = 0"
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 2,
-          "valores": [
-            "Luz reflejada D < umbral"
-          ]
+          "valor": "Luz reflejada D < umbral"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 3,
-          "valores": [
-            "decision · 1"
-          ]
+          "valor": "decision = 1"
+        },
+        {
+          "texto": "Si no",
+          "nivel": 2
         },
         {
           "texto": "Fijar variable a",
           "nivel": 3,
-          "valores": [
-            "decision · 2"
-          ]
+          "valor": "decision = 2"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -296,9 +300,7 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "mirar (45)"
-          ]
+          "valor": "mirar (45)"
         },
         {
           "texto": "escribir Hello",
@@ -308,7 +310,16 @@
           ]
         }
       ],
-      "notas": "Tres respuestas posibles: parar, torcer a un lado o al otro. El bloque sigue teniendo una sola salida, la variable."
+      "notas": "Tres respuestas posibles: parar, torcer a un lado o al otro. El bloque sigue teniendo una sola salida, la variable.",
+      "pasos": [
+        {
+          "texto": "Cambia el bloque mirar para que decida en dos pasos",
+          "hijos": [
+            "Pon decision a 0 cuando haya algo a menos de 15 centímetros",
+            "Mira la línea solo si el camino está libre"
+          ]
+        }
+      ]
     },
     {
       "practica": 4,
@@ -319,16 +330,12 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "mover segun"
-          ]
+          "valor": "mover segun"
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "decision = 1"
-          ]
+          "valor": "decision = 1"
         },
         {
           "texto": "empezar a mover derecha: 30",
@@ -336,6 +343,10 @@
           "valores": [
             "derecha: 30"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "empezar a mover derecha: 30",
@@ -369,19 +380,23 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "mirar (45)"
-          ]
+          "valor": "mirar (45)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "mover segun"
-          ]
+          "valor": "mover segun"
         }
       ],
-      "notas": "El bucle principal queda en dos líneas. Ese es el resultado que hay que enseñarles."
+      "notas": "El bucle principal queda en dos líneas. Ese es el resultado que hay que enseñarles.",
+      "pasos": [
+        {
+          "texto": "Crea un bloque llamado mover segun que, si decision vale 1, tuerza hacia un lado, y si no, hacia el otro"
+        },
+        {
+          "texto": "Úsalo detrás de mirar dentro de un bucle infinito"
+        }
+      ]
     }
   ],
   "construccion": {
@@ -410,6 +425,25 @@
       {
         "titulo": "La línea y los números",
         "texto": "Pega una línea negra ancha sobre fondo blanco. Antes de programar, escribe en la pantalla la luz reflejada y anota el número sobre negro y sobre blanco: el umbral es el punto medio de los dos."
+      }
+    ],
+    "materiales": [
+      {
+        "pieza": "color"
+      },
+      {
+        "pieza": "distancia"
+      },
+      {
+        "pieza": "marco",
+        "cantidad": 2
+      },
+      {
+        "pieza": "viga",
+        "cantidad": 6
+      },
+      {
+        "pieza": "pasador"
       }
     ]
   },
@@ -511,44 +545,36 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "mirar (umbral)"
-          ]
+          "valor": "mirar (umbral)"
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "Luz reflejada D < umbral"
-          ]
+          "valor": "Luz reflejada D < umbral"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "decision · 1"
-          ]
+          "valor": "decision = 1"
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "decision · 2"
-          ]
+          "valor": "decision = 2"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "mover segun"
-          ]
+          "valor": "mover segun"
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "decision = 1"
-          ]
+          "valor": "decision = 1"
         },
         {
           "texto": "empezar a mover derecha: 30",
@@ -556,6 +582,10 @@
           "valores": [
             "derecha: 30"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "empezar a mover derecha: 30",
@@ -589,19 +619,26 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "mirar (45)"
-          ]
+          "valor": "mirar (45)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "mover segun"
-          ]
+          "valor": "mover segun"
         }
       ],
-      "notas": "Tres pilas y un bucle de dos líneas. El umbral de 45 hay que ajustarlo a los números medidos en su pista."
+      "notas": "Tres pilas y un bucle de dos líneas. El umbral de 45 hay que ajustarlo a los números medidos en su pista.",
+      "pasos": [
+        {
+          "texto": "Crea el bloque mirar con hueco de umbral que ponga decision a 1 o a 2 según la luz reflejada"
+        },
+        {
+          "texto": "Crea el bloque mover segun que tuerza a un lado o a otro según decision"
+        },
+        {
+          "texto": "En el programa principal, prepara la base y repite sin parar llamar a mirar con 45 y a mover segun"
+        }
+      ]
     },
     {
       "titulo": "El seguidor que también frena",
@@ -610,69 +647,63 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "mirar (umbral)"
-          ]
+          "valor": "mirar (umbral)"
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "Distancia E < 15"
-          ]
+          "valor": "Distancia E < 15"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "decision · 0"
-          ]
+          "valor": "decision = 0"
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 2,
-          "valores": [
-            "Luz reflejada D < umbral"
-          ]
+          "valor": "Luz reflejada D < umbral"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 3,
-          "valores": [
-            "decision · 1"
-          ]
+          "valor": "decision = 1"
+        },
+        {
+          "texto": "Si no",
+          "nivel": 2
         },
         {
           "texto": "Fijar variable a",
           "nivel": 3,
-          "valores": [
-            "decision · 2"
-          ]
+          "valor": "decision = 2"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 0,
-          "valores": [
-            "mover segun"
-          ]
+          "valor": "mover segun"
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "decision = 0"
-          ]
+          "valor": "decision = 0"
         },
         {
           "texto": "parar movimiento",
           "nivel": 2
         },
         {
+          "texto": "Si no",
+          "nivel": 1
+        },
+        {
           "texto": "Si... entonces... Si no...",
           "nivel": 2,
-          "valores": [
-            "decision = 1"
-          ]
+          "valor": "decision = 1"
         },
         {
           "texto": "empezar a mover derecha: 30",
@@ -680,6 +711,10 @@
           "valores": [
             "derecha: 30"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 2
         },
         {
           "texto": "empezar a mover derecha: 30",
@@ -717,23 +752,17 @@
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "mirar (45)"
-          ]
+          "valor": "mirar (45)"
         },
         {
           "texto": "Mis bloques: Crear un bloque con entradas",
           "nivel": 1,
-          "valores": [
-            "mover segun"
-          ]
+          "valor": "mover segun"
         },
         {
           "texto": "Cuando el cronómetro",
           "nivel": 0,
-          "valores": [
-            "> 40"
-          ]
+          "valor": "> 40"
         },
         {
           "texto": "parar movimiento",
@@ -747,7 +776,15 @@
           ]
         }
       ],
-      "notas": "Cuatro pilas: dos bloques propios, el programa y el vigilante del tiempo. Los dos sensores entran por el mismo bloque mirar, que es la gracia."
+      "notas": "Cuatro pilas: dos bloques propios, el programa y el vigilante del tiempo. Los dos sensores entran por el mismo bloque mirar, que es la gracia.",
+      "pasos": [
+        {
+          "texto": "Amplía el bloque mirar para que ponga decision a 0 si hay algo a menos de 15 centímetros"
+        },
+        {
+          "texto": "Amplía mover segun para que, con decision a 0, pare el movimiento y encienda una cruz, y añade una pila aparte que a los 40 segundos pare el robot y escriba FIN"
+        }
+      ]
     }
   ]
 }

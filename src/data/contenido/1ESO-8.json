@@ -73,9 +73,7 @@
       {
         "texto": "Fijar motores de movimiento para que frenen al parar",
         "nivel": 0,
-        "valores": [
-          "frenar"
-        ]
+        "valor": "frenar"
       },
       {
         "texto": "fijar velocidad de movimiento al 50 %",
@@ -98,16 +96,12 @@
       {
         "texto": "Repetir bucle hasta",
         "nivel": 0,
-        "valores": [
-          "ángulo de guiñada > 90"
-        ]
+        "valor": "ángulo de guiñada > 90"
       },
       {
         "texto": "Esperar X segundos",
         "nivel": 1,
-        "valores": [
-          "0.01"
-        ]
+        "valor": "0.01"
       },
       {
         "texto": "parar movimiento",
@@ -133,9 +127,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "2"
-          ]
+          "valor": "2"
         },
         {
           "texto": "escribir Hello",
@@ -194,16 +186,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "ángulo de guiñada > 90"
-          ]
+          "valor": "ángulo de guiñada > 90"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.01"
-          ]
+          "valor": "0.01"
         },
         {
           "texto": "parar movimiento",
@@ -251,9 +239,7 @@
         {
           "texto": "Fijar motores de movimiento para que frenen al parar",
           "nivel": 0,
-          "valores": [
-            "frenar"
-          ]
+          "valor": "frenar"
         },
         {
           "texto": "fijar velocidad de movimiento al 50 %",
@@ -276,16 +262,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "ángulo de guiñada > 90"
-          ]
+          "valor": "ángulo de guiñada > 90"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.01"
-          ]
+          "valor": "0.01"
         },
         {
           "texto": "parar movimiento",
@@ -333,9 +315,7 @@
         {
           "texto": "Fijar motores de movimiento para que frenen al parar",
           "nivel": 0,
-          "valores": [
-            "frenar"
-          ]
+          "valor": "frenar"
         },
         {
           "texto": "fijar velocidad de movimiento al 50 %",
@@ -358,16 +338,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "ángulo de guiñada > 180"
-          ]
+          "valor": "ángulo de guiñada > 180"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.01"
-          ]
+          "valor": "0.01"
         },
         {
           "texto": "parar movimiento",
@@ -376,9 +352,7 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "60 · 0.4"
-          ]
+          "valor": "60 · 0.4"
         },
         {
           "texto": "encender dibujo durante 2 segundos",
@@ -568,9 +542,7 @@
         {
           "texto": "Fijar motores de movimiento para que frenen al parar",
           "nivel": 0,
-          "valores": [
-            "frenar"
-          ]
+          "valor": "frenar"
         },
         {
           "texto": "fijar velocidad de movimiento al 50 %",
@@ -582,9 +554,7 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "4"
-          ]
+          "valor": "4"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -609,16 +579,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 1,
-          "valores": [
-            "ángulo de guiñada > 90"
-          ]
+          "valor": "ángulo de guiñada > 90"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 2,
-          "valores": [
-            "0.01"
-          ]
+          "valor": "0.01"
         },
         {
           "texto": "parar movimiento",
@@ -702,9 +668,7 @@
         {
           "texto": "Fijar motores de movimiento para que frenen al parar",
           "nivel": 0,
-          "valores": [
-            "frenar"
-          ]
+          "valor": "frenar"
         },
         {
           "texto": "fijar velocidad de movimiento al 50 %",
@@ -723,16 +687,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "¿Está más próximo a? E 20 cm"
-          ]
+          "valor": "¿Está más próximo a? E 20 cm"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.01"
-          ]
+          "valor": "0.01"
         },
         {
           "texto": "parar movimiento",
@@ -752,16 +712,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "ángulo de guiñada > 90"
-          ]
+          "valor": "ángulo de guiñada > 90"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.01"
-          ]
+          "valor": "0.01"
         },
         {
           "texto": "parar movimiento",

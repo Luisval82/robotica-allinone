@@ -83,9 +83,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "midiendo · 1"
-        ]
+        "valor": "midiendo = 1"
       },
       {
         "texto": "mover ↑ durante 10 rotaciones",
@@ -99,16 +97,12 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "midiendo · 0"
-        ]
+        "valor": "midiendo = 0"
       },
       {
         "texto": "Enviar mensaje",
         "nivel": 0,
-        "valores": [
-          "analizar"
-        ]
+        "valor": "analizar"
       },
       {
         "texto": "Cuando se inicia el programa",
@@ -117,79 +111,57 @@
       {
         "texto": "Repetir bucle hasta",
         "nivel": 0,
-        "valores": [
-          "midiendo = 0"
-        ]
+        "valor": "midiendo = 0"
       },
       {
         "texto": "Añadir elemento a lista",
         "nivel": 1,
-        "valores": [
-          "huecos · Distancia E"
-        ]
+        "valor": "huecos · Distancia E"
       },
       {
         "texto": "Extensión Gráfico de líneas",
         "nivel": 1,
-        "valores": [
-          "Distancia E"
-        ]
+        "valor": "Distancia E"
       },
       {
         "texto": "Esperar X segundos",
         "nivel": 1,
-        "valores": [
-          "0.5"
-        ]
+        "valor": "0.5"
       },
       {
         "texto": "Cuando se reciba el mensaje",
         "nivel": 0,
-        "valores": [
-          "analizar"
-        ]
+        "valor": "analizar"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "mayor · Elemento 1 de huecos"
-        ]
+        "valor": "mayor = Elemento 1 de huecos"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "paso · 1"
-        ]
+        "valor": "paso = 1"
       },
       {
         "texto": "Repetir bucle hasta",
         "nivel": 0,
-        "valores": [
-          "paso > Longitud de lista huecos"
-        ]
+        "valor": "paso > Longitud de lista huecos"
       },
       {
         "texto": "Si... entonces...",
         "nivel": 1,
-        "valores": [
-          "Elemento paso de huecos > mayor"
-        ]
+        "valor": "Elemento paso de huecos > mayor"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 2,
-        "valores": [
-          "mayor · Elemento paso de huecos"
-        ]
+        "valor": "mayor = Elemento paso de huecos"
       },
       {
         "texto": "Cambiar variable por",
         "nivel": 1,
-        "valores": [
-          "paso · 1"
-        ]
+        "valor": "paso por 1"
       },
       {
         "texto": "escribir Hello",
@@ -241,23 +213,17 @@
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "20"
-          ]
+          "valor": "20"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 1,
-          "valores": [
-            "huecos · Distancia E"
-          ]
+          "valor": "huecos · Distancia E"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.2"
-          ]
+          "valor": "0.2"
         },
         {
           "texto": "escribir Hello",
@@ -278,7 +244,19 @@
             "marca": "mientras anda, otra pila apunta 20 distancias"
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Haz dos pilas",
+          "hijos": [
+            "En una, recorre dos baldosas (80 centímetros)",
+            "En la otra, repite veinte veces añadir la distancia a la lista huecos y esperar dos décimas"
+          ]
+        },
+        {
+          "texto": "Escribe al final cuántas medidas hay"
+        }
+      ]
     },
     {
       "practica": 2,
@@ -300,9 +278,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "midiendo · 1"
-          ]
+          "valor": "midiendo = 1"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -316,9 +292,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "midiendo · 0"
-          ]
+          "valor": "midiendo = 0"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -327,26 +301,28 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "midiendo = 0"
-          ]
+          "valor": "midiendo = 0"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 1,
-          "valores": [
-            "huecos · Distancia E"
-          ]
+          "valor": "huecos · Distancia E"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         }
       ],
-      "notas": "Una variable de estado controlando cuánto dura el registro. Es la unidad 6 aplicada a los datos."
+      "notas": "Una variable de estado controlando cuánto dura el registro. Es la unidad 6 aplicada a los datos.",
+      "pasos": [
+        {
+          "texto": "Pon la variable midiendo a 1 antes de arrancar y a 0 al terminar el recorrido"
+        },
+        {
+          "texto": "Repite en la otra pila hasta que midiendo valga 0 añadir la distancia a la lista y esperar medio segundo"
+        }
+      ]
     },
     {
       "practica": 3,
@@ -361,16 +337,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso = 1"
         },
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "paso > Longitud de lista huecos"
-          ]
+          "valor": "paso > Longitud de lista huecos"
         },
         {
           "texto": "escribir Hello",
@@ -382,19 +354,25 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.3"
-          ]
+          "valor": "0.3"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso por 1"
         }
       ],
-      "notas": "Recorrer con índice es la herramienta de la unidad. Si se pasan de la longitud, el elemento sale vacío."
+      "notas": "Recorrer con índice es la herramienta de la unidad. Si se pasan de la longitud, el elemento sale vacío.",
+      "pasos": [
+        {
+          "texto": "Con la lista huecos ya llena, pon el índice paso a 1 y repite hasta que pase de la longitud de la lista",
+          "hijos": [
+            "Escribe el elemento que toca",
+            "Espera tres décimas",
+            "Sube paso en uno"
+          ]
+        }
+      ]
     },
     {
       "practica": 4,
@@ -409,9 +387,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 0,
-          "valores": [
-            "¿La lista huecos contiene 0?"
-          ]
+          "valor": "¿La lista huecos contiene 0?"
         },
         {
           "texto": "escribir Hello",
@@ -428,6 +404,10 @@
           ]
         },
         {
+          "texto": "Si no",
+          "nivel": 0
+        },
+        {
           "texto": "escribir Hello",
           "nivel": 1,
           "valores": [
@@ -442,7 +422,16 @@
           ]
         }
       ],
-      "notas": "Un bloque frente a un bucle de seis. Conviene que vean las dos formas de responder a lo mismo."
+      "notas": "Un bloque frente a un bucle de seis. Conviene que vean las dos formas de responder a lo mismo.",
+      "pasos": [
+        {
+          "texto": "Comprueba si la lista huecos contiene el valor 0",
+          "hijos": [
+            "Si lo contiene, escribe PEGADO y pon el botón en rojo",
+            "Si no, escribe LIBRE y ponlo en verde"
+          ]
+        }
+      ]
     }
   ],
   "construccion": {
@@ -471,6 +460,25 @@
       {
         "titulo": "El pasillo",
         "texto": "Construye un pasillo de metro y medio con libros o cajas, dejando dos huecos de anchuras distintas. Ahí se verá si el programa encuentra el más ancho."
+      }
+    ],
+    "materiales": [
+      {
+        "pieza": "distancia"
+      },
+      {
+        "pieza": "color"
+      },
+      {
+        "pieza": "marco",
+        "cantidad": 2
+      },
+      {
+        "pieza": "viga",
+        "cantidad": 6
+      },
+      {
+        "pieza": "pasador"
       }
     ]
   },
@@ -598,9 +606,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "midiendo · 1"
-          ]
+          "valor": "midiendo = 1"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -614,9 +620,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "midiendo · 0"
-          ]
+          "valor": "midiendo = 0"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -625,30 +629,22 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "midiendo = 0"
-          ]
+          "valor": "midiendo = 0"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 1,
-          "valores": [
-            "huecos · Distancia E"
-          ]
+          "valor": "huecos · Distancia E"
         },
         {
           "texto": "Extensión Gráfico de líneas",
           "nivel": 1,
-          "valores": [
-            "Distancia E"
-          ]
+          "valor": "Distancia E"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         }
       ],
       "notas": "Dos pilas y un estado que las sincroniza. En el gráfico se tienen que ver los dos huecos del pasillo.",
@@ -666,7 +662,23 @@
             "marca": "midiendo = 0 y manda analizar; el sensor mide al costado"
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Monta el pasillo a lo largo de tres baldosas"
+        },
+        {
+          "texto": "Pon midiendo a 1, prepara la base y recorre esas tres baldosas (120 centímetros), y al terminar pon midiendo a 0"
+        },
+        {
+          "texto": "En otra pila, repite hasta que midiendo valga 0",
+          "hijos": [
+            "Añade la distancia a la lista huecos",
+            "Mándala al gráfico de líneas",
+            "Espera medio segundo"
+          ]
+        }
+      ]
     },
     {
       "titulo": "El hueco más ancho",
@@ -686,9 +698,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "midiendo · 1"
-          ]
+          "valor": "midiendo = 1"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -702,16 +712,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "midiendo · 0"
-          ]
+          "valor": "midiendo = 0"
         },
         {
           "texto": "Enviar mensaje",
           "nivel": 0,
-          "valores": [
-            "analizar"
-          ]
+          "valor": "analizar"
         },
         {
           "texto": "Cuando se inicia el programa",
@@ -720,79 +726,57 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "midiendo = 0"
-          ]
+          "valor": "midiendo = 0"
         },
         {
           "texto": "Añadir elemento a lista",
           "nivel": 1,
-          "valores": [
-            "huecos · Distancia E"
-          ]
+          "valor": "huecos · Distancia E"
         },
         {
           "texto": "Extensión Gráfico de líneas",
           "nivel": 1,
-          "valores": [
-            "Distancia E"
-          ]
+          "valor": "Distancia E"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.5"
-          ]
+          "valor": "0.5"
         },
         {
           "texto": "Cuando se reciba el mensaje",
           "nivel": 0,
-          "valores": [
-            "analizar"
-          ]
+          "valor": "analizar"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "mayor · Elemento 1 de huecos"
-          ]
+          "valor": "mayor = Elemento 1 de huecos"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso = 1"
         },
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "paso > Longitud de lista huecos"
-          ]
+          "valor": "paso > Longitud de lista huecos"
         },
         {
           "texto": "Si... entonces...",
           "nivel": 1,
-          "valores": [
-            "Elemento paso de huecos > mayor"
-          ]
+          "valor": "Elemento paso de huecos > mayor"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 2,
-          "valores": [
-            "mayor · Elemento paso de huecos"
-          ]
+          "valor": "mayor = Elemento paso de huecos"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "paso · 1"
-          ]
+          "valor": "paso por 1"
         },
         {
           "texto": "escribir Hello",
@@ -817,7 +801,22 @@
             "marca": "al llegar, recorre la lista y saca el mayor"
           }
         ]
-      }
+      },
+      "pasos": [
+        {
+          "texto": "Con el pasillo de tres baldosas del ejercicio anterior, añade una tercera pila que arranque con el mensaje analizar, mandado al terminar el recorrido"
+        },
+        {
+          "texto": "En ella, pon mayor al primer elemento de la lista y paso a 1, y repite hasta que paso pase de la longitud",
+          "hijos": [
+            "Cambia mayor si el elemento que toca es más grande",
+            "Sube paso en uno"
+          ]
+        },
+        {
+          "texto": "Escribe el resultado al final"
+        }
+      ]
     }
   ]
 }

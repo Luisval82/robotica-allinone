@@ -53,16 +53,12 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "total · 0"
-        ]
+        "valor": "total = 0"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "pesadas · 0"
-        ]
+        "valor": "pesadas = 0"
       },
       {
         "texto": "Bucle infinito",
@@ -71,30 +67,22 @@
       {
         "texto": "Esperar hasta que",
         "nivel": 1,
-        "valores": [
-          "Presión F > 20"
-        ]
+        "valor": "Presión F > 20"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 1,
-        "valores": [
-          "ultima · Presión F"
-        ]
+        "valor": "ultima = Presión F"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 1,
-        "valores": [
-          "total · total + ultima"
-        ]
+        "valor": "total = total + ultima"
       },
       {
         "texto": "Cambiar variable por",
         "nivel": 1,
-        "valores": [
-          "pesadas · 1"
-        ]
+        "valor": "pesadas por 1"
       },
       {
         "texto": "escribir Hello",
@@ -106,9 +94,7 @@
       {
         "texto": "Esperar hasta que",
         "nivel": 1,
-        "valores": [
-          "Presión F < 5"
-        ]
+        "valor": "Presión F < 5"
       }
     ]
   },
@@ -154,9 +140,7 @@
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "Presión F > 50"
-          ]
+          "valor": "Presión F > 50"
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -164,6 +148,10 @@
           "valores": [
             "rojo"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "poner luz del botón central en rojo",
@@ -197,9 +185,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "total · 0"
-          ]
+          "valor": "total = 0"
         },
         {
           "texto": "Bucle infinito",
@@ -208,16 +194,12 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Presión F > 20"
-          ]
+          "valor": "Presión F > 20"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 1,
-          "valores": [
-            "total · total + Presión F"
-          ]
+          "valor": "total = total + Presión F"
         },
         {
           "texto": "escribir Hello",
@@ -229,9 +211,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Presión F < 5"
-          ]
+          "valor": "Presión F < 5"
         }
       ],
       "notas": "Las dos esperas con umbrales distintos evitan que una sola pesada cuente varias veces mientras sueltas.",
@@ -260,16 +240,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "total · 0"
-          ]
+          "valor": "total = 0"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "pesadas · 0"
-          ]
+          "valor": "pesadas = 0"
         },
         {
           "texto": "Bucle infinito",
@@ -278,23 +254,17 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Presión F > 20"
-          ]
+          "valor": "Presión F > 20"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 1,
-          "valores": [
-            "total · total + Presión F"
-          ]
+          "valor": "total = total + Presión F"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "pesadas · 1"
-          ]
+          "valor": "pesadas por 1"
         },
         {
           "texto": "escribir Hello",
@@ -306,9 +276,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Presión F < 5"
-          ]
+          "valor": "Presión F < 5"
         }
       ],
       "notas": "La media necesita dos variables: lo acumulado y cuántas veces. Es el primer cálculo de verdad del curso.",
@@ -484,16 +452,12 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "total · 0"
-          ]
+          "valor": "total = 0"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "pesadas · 0"
-          ]
+          "valor": "pesadas = 0"
         },
         {
           "texto": "Bucle infinito",
@@ -502,30 +466,22 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Presión F > 20"
-          ]
+          "valor": "Presión F > 20"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 1,
-          "valores": [
-            "ultima · Presión F"
-          ]
+          "valor": "ultima = Presión F"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 1,
-          "valores": [
-            "total · total + ultima"
-          ]
+          "valor": "total = total + ultima"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "pesadas · 1"
-          ]
+          "valor": "pesadas por 1"
         },
         {
           "texto": "escribir Hello",
@@ -537,9 +493,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Presión F < 5"
-          ]
+          "valor": "Presión F < 5"
         }
       ],
       "notas": "Tres variables trabajando juntas. Lo que se corrige es que los «fijar a 0» estén fuera del bucle.",
@@ -572,23 +526,17 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Presión F > 20"
-          ]
+          "valor": "Presión F > 20"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 1,
-          "valores": [
-            "ultima · Presión F"
-          ]
+          "valor": "ultima = Presión F"
         },
         {
           "texto": "Si... entonces... Si no...",
           "nivel": 1,
-          "valores": [
-            "ultima > 70"
-          ]
+          "valor": "ultima > 70"
         },
         {
           "texto": "escribir Hello",
@@ -606,6 +554,10 @@
             "90",
             "grados"
           ]
+        },
+        {
+          "texto": "Si no",
+          "nivel": 1
         },
         {
           "texto": "escribir Hello",
@@ -627,9 +579,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "Presión F < 5"
-          ]
+          "valor": "Presión F < 5"
         }
       ],
       "notas": "Guardar la lectura antes de decidir es importante: si comparas el sensor directamente, el valor puede haber cambiado entre una línea y la siguiente.",

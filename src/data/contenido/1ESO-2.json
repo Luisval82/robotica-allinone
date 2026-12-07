@@ -82,9 +82,7 @@
       {
         "texto": "Esperar X segundos",
         "nivel": 0,
-        "valores": [
-          "3"
-        ]
+        "valor": "3"
       },
       {
         "texto": "A fijar velocidad al 75 %",
@@ -97,9 +95,7 @@
       {
         "texto": "Esperar X segundos",
         "nivel": 0,
-        "valores": [
-          "3"
-        ]
+        "valor": "3"
       },
       {
         "texto": "A fijar velocidad al 75 %",
@@ -112,9 +108,7 @@
       {
         "texto": "Esperar X segundos",
         "nivel": 0,
-        "valores": [
-          "3"
-        ]
+        "valor": "3"
       },
       {
         "texto": "A parar motor",
@@ -227,9 +221,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "4"
-          ]
+          "valor": "4"
         },
         {
           "texto": "A parar motor",
@@ -263,9 +255,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         },
         {
           "texto": "A ir durante 1 rotaciones",
@@ -457,9 +447,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "3"
-          ]
+          "valor": "3"
         },
         {
           "texto": "A fijar velocidad al 75 %",
@@ -472,9 +460,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "3"
-          ]
+          "valor": "3"
         },
         {
           "texto": "A fijar velocidad al 75 %",
@@ -487,9 +473,7 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "3"
-          ]
+          "valor": "3"
         },
         {
           "texto": "A parar motor",
@@ -533,9 +517,7 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "60 · 0.3"
-          ]
+          "valor": "60 · 0.3"
         },
         {
           "texto": "A ir durante 1 rotaciones",
@@ -550,9 +532,7 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "60 · 0.3"
-          ]
+          "valor": "60 · 0.3"
         },
         {
           "texto": "A ir por la ruta más corta a la posición 0",

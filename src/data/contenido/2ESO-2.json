@@ -97,9 +97,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "tiempo · Cronómetro"
-        ]
+        "valor": "tiempo = Cronómetro"
       },
       {
         "texto": "escribir Hello",
@@ -215,9 +213,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "tiempo · Cronómetro"
-          ]
+          "valor": "tiempo = Cronómetro"
         },
         {
           "texto": "escribir Hello",
@@ -275,16 +271,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "Cronómetro > 10"
-          ]
+          "valor": "Cronómetro > 10"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.05"
-          ]
+          "valor": "0.05"
         },
         {
           "texto": "parar movimiento",
@@ -342,16 +334,12 @@
         {
           "texto": "Repetir bucle hasta",
           "nivel": 0,
-          "valores": [
-            "¿Está más próximo a? E 15 cm"
-          ]
+          "valor": "¿Está más próximo a? E 15 cm"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "0.05"
-          ]
+          "valor": "0.05"
         },
         {
           "texto": "parar movimiento",
@@ -360,9 +348,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "tiempo · Cronómetro"
-          ]
+          "valor": "tiempo = Cronómetro"
         },
         {
           "texto": "escribir Hello",
@@ -595,9 +581,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "tiempo · Cronómetro"
-          ]
+          "valor": "tiempo = Cronómetro"
         },
         {
           "texto": "escribir Hello",
@@ -696,9 +680,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "tiempo · Cronómetro"
-          ]
+          "valor": "tiempo = Cronómetro"
         },
         {
           "texto": "escribir Hello",

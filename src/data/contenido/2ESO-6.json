@@ -72,16 +72,12 @@
       {
         "texto": "Fijar aceleración del motor",
         "nivel": 0,
-        "valores": [
-          "A+B · suave"
-        ]
+        "valor": "A+B · suave"
       },
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "destino · Elegir un número aleatorio 1 a 3"
-        ]
+        "valor": "destino = Elegir un número aleatorio 1 a 3"
       },
       {
         "texto": "escribir Hello",
@@ -93,9 +89,7 @@
       {
         "texto": "Fijar variable a",
         "nivel": 0,
-        "valores": [
-          "camino · destino × 20"
-        ]
+        "valor": "camino = destino × 20"
       },
       {
         "texto": "mover ↑ durante 10 rotaciones",
@@ -109,9 +103,7 @@
       {
         "texto": "Tocar nota X segundos",
         "nivel": 0,
-        "valores": [
-          "67 · 0.4"
-        ]
+        "valor": "67 · 0.4"
       }
     ]
   },
@@ -144,9 +136,7 @@
         {
           "texto": "Fijar aceleración del motor",
           "nivel": 0,
-          "valores": [
-            "A+B · de golpe"
-          ]
+          "valor": "A+B · de golpe"
         },
         {
           "texto": "fijar velocidad de movimiento al 50 %",
@@ -214,9 +204,7 @@
         {
           "texto": "Fijar aceleración del motor",
           "nivel": 0,
-          "valores": [
-            "A+B · suave"
-          ]
+          "valor": "A+B · suave"
         },
         {
           "texto": "fijar velocidad de movimiento al 50 %",
@@ -279,16 +267,12 @@
         {
           "texto": "Empezar a mover a velocidad...",
           "nivel": 0,
-          "valores": [
-            "A 40 · B 20"
-          ]
+          "valor": "A 40 · B 20"
         },
         {
           "texto": "Esperar X segundos",
           "nivel": 0,
-          "valores": [
-            "3"
-          ]
+          "valor": "3"
         },
         {
           "texto": "parar movimiento",
@@ -325,16 +309,12 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "¿Está presionado? F"
-          ]
+          "valor": "¿Está presionado? F"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 1,
-          "valores": [
-            "dado · Elegir un número aleatorio 1 a 6"
-          ]
+          "valor": "dado = Elegir un número aleatorio 1 a 6"
         },
         {
           "texto": "escribir Hello",
@@ -346,9 +326,7 @@
         {
           "texto": "Esperar hasta que",
           "nivel": 1,
-          "valores": [
-            "no ¿Está presionado? F"
-          ]
+          "valor": "no ¿Está presionado? F"
         }
       ],
       "notas": "Si no se guarda en una variable y se pide el azar dos veces, salen dos números distintos. Es un fallo muy típico.",
@@ -530,16 +508,12 @@
         {
           "texto": "Fijar aceleración del motor",
           "nivel": 0,
-          "valores": [
-            "A+B · suave"
-          ]
+          "valor": "A+B · suave"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "destino · Elegir un número aleatorio 1 a 3"
-          ]
+          "valor": "destino = Elegir un número aleatorio 1 a 3"
         },
         {
           "texto": "escribir Hello",
@@ -551,9 +525,7 @@
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "camino · destino × 20"
-          ]
+          "valor": "camino = destino × 20"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -567,9 +539,7 @@
         {
           "texto": "Tocar nota X segundos",
           "nivel": 0,
-          "valores": [
-            "67 · 0.4"
-          ]
+          "valor": "67 · 0.4"
         }
       ],
       "notas": "Lo que se corrige es que el azar se guarde una sola vez y que la distancia salga de la cuenta, no de tres ramas.",
@@ -630,23 +600,17 @@
         {
           "texto": "Fijar aceleración del motor",
           "nivel": 0,
-          "valores": [
-            "A+B · suave"
-          ]
+          "valor": "A+B · suave"
         },
         {
           "texto": "Fijar variable a",
           "nivel": 0,
-          "valores": [
-            "paradas · 0"
-          ]
+          "valor": "paradas = 0"
         },
         {
           "texto": "Repetir bucle",
           "nivel": 0,
-          "valores": [
-            "3"
-          ]
+          "valor": "3"
         },
         {
           "texto": "mover ↑ durante 10 rotaciones",
@@ -660,23 +624,17 @@
         {
           "texto": "Esperar X segundos",
           "nivel": 1,
-          "valores": [
-            "1"
-          ]
+          "valor": "1"
         },
         {
           "texto": "Tocar nota X segundos",
           "nivel": 1,
-          "valores": [
-            "60 · 0.3"
-          ]
+          "valor": "60 · 0.3"
         },
         {
           "texto": "Cambiar variable por",
           "nivel": 1,
-          "valores": [
-            "paradas · 1"
-          ]
+          "valor": "paradas por 1"
         },
         {
           "texto": "escribir Hello",
